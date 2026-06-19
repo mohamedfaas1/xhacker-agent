@@ -1,0 +1,102 @@
+models:
+  deepseek:
+    provider: huggingface
+    model_id: deepseek-ai/DeepSeek-V4-Pro
+    enabled: true
+    description: Deep reasoning and security analysis via Hugging Face Router.
+    best_for:
+      - complex_security_reasoning
+      - code_security_review
+      - vulnerability_analysis
+      - report_reasoning
+      - threat_modeling
+      - deep_reasoning
+      - technical_planning
+    default_temperature: 0.2
+    default_max_tokens: 4096
+
+  kimi:
+    provider: huggingface
+    model_id: moonshotai/Kimi-K2.6
+    enabled: true
+    description: Long-context coding, architecture, and multi-file planning via Hugging Face Router.
+    best_for:
+      - long_context_repo_analysis
+      - agentic_coding
+      - refactoring
+      - debugging
+      - architecture_generation
+      - multi_file_project_planning
+      - large_prompt_handling
+    default_temperature: 0.2
+    default_max_tokens: 4096
+
+  cyber:
+    provider: huggingface
+    model_id: DeepHat/DeepHat-V1-7B
+    enabled: true
+    description: >
+      Configurable cybersecurity specialist model via Hugging Face Router.
+      Override with HF_CYBER_MODEL=WhiteRabbitNeo/WhiteRabbitNeo-V3-7B if you have access.
+    best_for:
+      - cybersecurity_specialist_review
+      - devops_security
+      - secure_configuration_review
+      - finding_explanation
+      - security_report_review
+      - security_hardening_guidance
+    default_temperature: 0.15
+    default_max_tokens: 4096
+
+  gemini_flash:
+    provider: gemini
+    model_id: gemini-3.5-flash
+    enabled: true
+    description: Fast Gemini model for voice, summarisation, and lightweight responses.
+    best_for:
+      - fast_chat
+      - voice_command_understanding
+      - summarization
+      - quick_planning
+      - lightweight_reasoning
+      - assistant_response
+      - short_report_summary
+    default_temperature: 0.3
+    default_max_tokens: 4096
+
+routing:
+  default:
+    provider: huggingface
+    model: deepseek
+
+  tasks:
+    complex_security_reasoning: {provider: huggingface, model: deepseek}
+    code_security_review:       {provider: huggingface, model: deepseek}
+    vulnerability_analysis:     {provider: huggingface, model: deepseek}
+    report_reasoning:           {provider: huggingface, model: deepseek}
+    threat_modeling:            {provider: huggingface, model: deepseek}
+    deep_reasoning:             {provider: huggingface, model: deepseek}
+    technical_planning:         {provider: huggingface, model: deepseek}
+
+    long_context_repo_analysis:  {provider: huggingface, model: kimi}
+    agentic_coding:              {provider: huggingface, model: kimi}
+    refactoring:                 {provider: huggingface, model: kimi}
+    debugging:                   {provider: huggingface, model: kimi}
+    architecture_generation:     {provider: huggingface, model: kimi}
+    multi_file_project_planning: {provider: huggingface, model: kimi}
+    large_prompt_handling:       {provider: huggingface, model: kimi}
+
+    cybersecurity_specialist_review: {provider: huggingface, model: cyber}
+    devops_security:                 {provider: huggingface, model: cyber}
+    secure_configuration_review:     {provider: huggingface, model: cyber}
+    finding_explanation:             {provider: huggingface, model: cyber}
+    security_report_review:          {provider: huggingface, model: cyber}
+    security_hardening_guidance:     {provider: huggingface, model: cyber}
+
+    fast_chat:                   {provider: gemini, model: gemini_flash}
+    voice_command_understanding: {provider: gemini, model: gemini_flash}
+    summarization:               {provider: gemini, model: gemini_flash}
+    quick_planning:              {provider: gemini, model: gemini_flash}
+    lightweight_reasoning:       {provider: gemini, model: gemini_flash}
+    assistant_response:          {provider: gemini, model: gemini_flash}
+    short_report_summary:        {provider: gemini, model: gemini_flash}

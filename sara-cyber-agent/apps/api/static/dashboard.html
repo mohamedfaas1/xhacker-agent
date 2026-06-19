@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Cyber Agent | Control Panel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #08090d;
+            --panel-bg: rgba(18, 20, 30, 0.65);
+            --border-color: rgba(255, 255, 255, 0.08);
+            --accent-primary: #1ef3a3; /* Emerald Neon */
+            --accent-secondary: #00d4ff; /* Cyber Cyan */
+            --accent-purple: #9d4edd; /* Cyber Purple */
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --danger: #ff4a6b;
+            --success: #10b981;
+            --card-glow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: radial-gradient(circle at 50% 0%, #171821 0%, var(--bg-color) 80%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbars */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.1);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.15);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+            background: rgba(8, 9, 13, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-pulse {
+            width: 14px;
+            height: 14px;
+            background-color: var(--accent-primary);
+            border-radius: 50%;
+            box-shadow: 0 0 15px var(--accent-primary);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.6; }
+            50% { transform: scale(1.15); opacity: 1; box-shadow: 0 0 22px var(--accent-primary); }
+            100% { transform: scale(0.95); opacity: 0.6; }
+        }
+
+        .logo-text {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .connection-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .badge {
+            background: rgba(255, 74, 107, 0.1);
+            color: var(--danger);
+            border: 1px solid rgba(255, 74, 107, 0.25);
+            padding: 5px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+        }
+
+        .badge.connected {
+            background: rgba(30, 243, 163, 0.1);
+            color: var(--accent-primary);
+            border: 1px solid rgba(30, 243, 163, 0.25);
+        }
+
+        /* Layout Grid */
+        main {
+            display: grid;
+            grid-template-columns: 1fr 420px;
+            gap: 1.5rem;
+            max-width: 1600px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.5rem;
+            flex-grow: 1;
+            height: calc(100vh - 80px);
+        }
+
+        @media (max-width: 1100px) {
+            main {
+                grid-template-columns: 1fr;
+                height: auto;
+            }
+        }
+
+        .glass-panel {
+            background: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--card-glow);
+            overflow: hidden;
+        }
+
+        /* ── Center Content Area ── */
+        .workspace {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            height: 100%;
+        }
+
+        .tab-nav {
+            display: flex;
+            gap: 10px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            font-family: inherit;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: all 0.2s;
+        }
+
+        .tab-btn.active {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--accent-secondary);
+            box-shadow: inset 0 0 8px rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.15);
+        }
+
+        .tab-content {
+            display: none;
+            flex-grow: 1;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .tab-content.active {
+            display: flex;
+        }
+
+        /* ── Chat Terminal ── */
+        .terminal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .chat-messages {
+            flex-grow: 1;
+            overflow-y: auto;
+            padding-right: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .message {
+            max-width: 85%;
+            padding: 14px 18px;
+            border-radius: 14px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            position: relative;
+        }
+
+        .message.user {
+            align-self: flex-end;
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.18), rgba(0, 212, 255, 0.04));
+            border: 1px solid rgba(0, 212, 255, 0.25);
+            border-bottom-right-radius: 4px;
+        }
+
+        .message.sara {
+            align-self: flex-start;
+            background: linear-gradient(135deg, rgba(30, 243, 163, 0.15), rgba(30, 243, 163, 0.03));
+            border: 1px solid rgba(30, 243, 163, 0.25);
+            border-bottom-left-radius: 4px;
+        }
+
+        .message.system {
+            align-self: center;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            border-radius: 8px;
+        }
+
+        .msg-meta {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 8px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 6px;
+        }
+
+        .input-bar {
+            display: flex;
+            gap: 10px;
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 8px;
+            align-items: center;
+        }
+
+        .input-bar input {
+            flex-grow: 1;
+            background: transparent;
+            border: none;
+            color: var(--text-primary);
+            padding: 10px 14px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            outline: none;
+        }
+
+        .btn {
+            background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+            border: none;
+            border-radius: 10px;
+            color: #08090d;
+            padding: 10px 18px;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            box-shadow: 0 0 15px rgba(30, 243, 163, 0.3);
+        }
+
+        .btn-mic {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-mic.recording {
+            background: rgba(255, 74, 107, 0.2);
+            border-color: var(--danger);
+            color: var(--danger);
+            animation: pulse-red 1.5s infinite;
+        }
+
+        @keyframes pulse-red {
+            0% { box-shadow: 0 0 0 0 rgba(255, 74, 107, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 74, 107, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 74, 107, 0); }
+        }
+
+        /* ── Audio Level Visualizer ── */
+        .audio-wave {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            height: 30px;
+        }
+
+        .wave-bar {
+            width: 3px;
+            height: 6px;
+            background: var(--accent-primary);
+            border-radius: 1.5px;
+            transition: height 0.15s ease;
+        }
+
+        .recording .wave-bar {
+            animation: bounce 0.6s infinite alternate;
+        }
+        .recording .wave-bar:nth-child(2) { animation-delay: 0.1s; }
+        .recording .wave-bar:nth-child(3) { animation-delay: 0.2s; }
+        .recording .wave-bar:nth-child(4) { animation-delay: 0.3s; }
+        .recording .wave-bar:nth-child(5) { animation-delay: 0.4s; }
+
+        @keyframes bounce {
+            from { height: 6px; }
+            to { height: 26px; }
+        }
+
+        /* ── Tool suite tab ── */
+        .tools-layout {
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            gap: 1.25rem;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .tool-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            overflow-y: auto;
+            border-right: 1px solid var(--border-color);
+            padding-right: 12px;
+        }
+
+        .tool-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 10px 14px;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.2s;
+        }
+
+        .tool-card:hover, .tool-card.active {
+            background: rgba(0, 212, 255, 0.06);
+            border-color: var(--accent-secondary);
+        }
+
+        .tool-card h4 {
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+            color: var(--text-primary);
+        }
+
+        .tool-card p {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .tool-runner {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            overflow-y: auto;
+            padding-left: 4px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .form-group input, .form-group textarea {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-primary);
+            padding: 10px 14px;
+            font-size: 0.9rem;
+            outline: none;
+            font-family: inherit;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--accent-secondary);
+        }
+
+        .tool-result {
+            background: rgba(0,0,0,0.4);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 14px;
+            font-family: monospace;
+            font-size: 0.8rem;
+            white-space: pre-wrap;
+            overflow-x: auto;
+            flex-grow: 1;
+            min-height: 180px;
+        }
+
+        /* ── Right Status Sidebar ── */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        .section-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--accent-secondary);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .status-card {
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 14px;
+        }
+
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+        }
+
+        .status-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .status-label {
+            color: var(--text-secondary);
+        }
+
+        .status-val {
+            font-family: monospace;
+            font-weight: 600;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 8px var(--success);
+        }
+
+        /* ── Audit Logs Sidebar ── */
+        .logs-box {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            min-height: 250px;
+        }
+
+        .logs-container {
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 10px;
+            flex-grow: 1;
+            overflow-y: auto;
+            font-family: monospace;
+            font-size: 0.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .log-line {
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+            line-height: 1.4;
+        }
+
+        .log-timestamp {
+            color: var(--accent-secondary);
+        }
+
+        .log-tag {
+            color: var(--accent-primary);
+            font-weight: 600;
+        }
+
+        .log-body {
+            color: #d1d5db;
+        }
+
+        .refresh-btn {
+            font-size: 0.75rem;
+            background: transparent;
+            border: none;
+            color: var(--accent-primary);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo-pulse"></div>
+            <div class="logo-text">SARA CONTROL PANEL</div>
+        </div>
+        <div class="connection-status">
+            <span class="badge" id="badge-ws">Disconnected</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Center Panel Workspace -->
+        <section class="glass-panel workspace">
+            <nav class="tab-nav">
+                <button class="tab-btn active" onclick="switchTab('terminal')">🤖 Cyber Terminal</button>
+                <button class="tab-btn" onclick="switchTab('tools')">🛡 Security Tool Suite</button>
+            </nav>
+
+            <!-- TAB 1: Chat Terminal -->
+            <div class="tab-content active" id="tab-terminal">
+                <div class="terminal-header">
+                    <div>
+                        <h3 style="font-size: 1.1rem;">Interactive Chat</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary);">Direct websocket session with prompt routing and model feedback</p>
+                    </div>
+                    <div class="audio-wave" id="audio-wave">
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chat-box">
+                    <div class="message system">
+                        Secure control plane active. Speak or type instructions.
+                    </div>
+                </div>
+
+                <div class="input-bar">
+                    <button class="btn-mic" id="btn-voice" title="Voice Assist Mode (Uses Browser Speech APIs)">
+                        🎤
+                    </button>
+                    <input type="text" id="input-message" placeholder="Ask Sara anything or speak command..." autocomplete="off" autofocus>
+                    <button class="btn" id="btn-send">Send</button>
+                </div>
+            </div>
+
+            <!-- TAB 2: Tool Suite Executor -->
+            <div class="tab-content" id="tab-tools">
+                <div class="tools-layout">
+                    <!-- Tool Selector Sidebar -->
+                    <div class="tool-sidebar" id="tool-list">
+                        <!-- Loaded via JS -->
+                        <div class="tool-card active">
+                            <h4>Loading Tools...</h4>
+                        </div>
+                    </div>
+
+                    <!-- Tool execution console -->
+                    <div class="tool-runner">
+                        <h3 id="runner-title" style="color: var(--accent-secondary); font-size: 1.1rem;">Run Tool</h3>
+                        <p id="runner-desc" style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 10px;">Select a defensive tool from the list to populate arguments</p>
+                        
+                        <div id="runner-inputs" style="display: flex; flex-direction: column; gap: 1rem;">
+                            <!-- Dynamically generated inputs -->
+                        </div>
+
+                        <div style="margin-top: 10px; display: flex; gap: 10px;">
+                            <button class="btn" id="btn-run-tool">Execute Tool</button>
+                        </div>
+
+                        <h4 style="margin-top: 15px; font-size: 0.9rem; color: var(--text-secondary);">Execution Console Output</h4>
+                        <div class="tool-result" id="tool-output">
+{
+  "status": "awaiting_execution"
+}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right System Monitor Sidebar -->
+        <section class="glass-panel sidebar">
+            <div>
+                <h3 class="section-title">System Status</h3>
+                <div class="status-card">
+                    <div class="status-row">
+                        <span class="status-label">Operational Mode</span>
+                        <span class="status-val"><span class="status-dot"></span> Ready</span>
+                    </div>
+                    <div class="status-row">
+                        <span class="status-label">Engine Core</span>
+                        <span class="status-val" style="color: var(--accent-secondary);">Gemini 3.5 Flash</span>
+                    </div>
+                    <div class="status-row">
+                        <span class="status-label">External Guard</span>
+                        <span class="status-val" style="color: var(--accent-primary);">Adapter Active</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="logs-box">
+                <h3 class="section-title">
+                    <span>Audit Registry</span>
+                    <button class="refresh-btn" onclick="loadAuditLogs()">🔄 Refresh</button>
+                </h3>
+                <div class="logs-container" id="audit-log-view">
+                    <!-- Loaded via API -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // ── Navigation tabs ──
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+            
+            // Find appropriate button
+            const idx = tabId === 'terminal' ? 0 : 1;
+            document.querySelectorAll('.tab-btn')[idx].classList.add('active');
+            document.getElementById(`tab-${tabId}`).classList.add('active');
+
+            if (tabId === 'tools') {
+                loadTools();
+            }
+        }
+
+        // ── WebSocket & Chat ──
+        const inputMessage = document.getElementById("input-message");
+        const btnSend = document.getElementById("btn-send");
+        const chatBox = document.getElementById("chat-box");
+        const badgeWS = document.getElementById("badge-ws");
+        const audioWave = document.getElementById("audio-wave");
+        
+        let ws;
+
+        function connect() {
+            const proto = window.location.protocol === "https:" ? "wss://" : "ws://";
+            const host = window.location.host;
+            ws = new WebSocket(`${proto}${host}/ws/chat`);
+
+            ws.onopen = () => {
+                badgeWS.textContent = "Secure WS Connected";
+                badgeWS.className = "badge connected";
+            };
+
+            ws.onclose = () => {
+                badgeWS.textContent = "WS Reconnecting...";
+                badgeWS.className = "badge";
+                setTimeout(connect, 3000);
+            };
+
+            ws.onmessage = (event) => {
+                const data = JSON.parse(event.data);
+                if (data.type === "typing") {
+                    if (data.status) {
+                        audioWave.classList.add("recording");
+                    } else {
+                        audioWave.classList.remove("recording");
+                    }
+                } else if (data.type === "response") {
+                    appendChat("sara", data.message, data);
+                    speakText(data.message);
+                    loadAuditLogs();
+                } else if (data.type === "error") {
+                    appendChat("system", `Error: ${data.error}`);
+                }
+            };
+        }
+
+        function appendChat(role, message, info = null) {
+            const div = document.createElement("div");
+            div.className = `message ${role}`;
+
+            const text = document.createElement("div");
+            text.textContent = message;
+            div.appendChild(text);
+
+            if (info) {
+                const meta = document.createElement("div");
+                meta.className = "msg-meta";
+                const prov = info.provider ? info.provider.toUpperCase() : 'HF';
+                const mdl = info.model ? info.model.split('/').pop() : 'Default';
+                const lat = info.latency_ms ? `${info.latency_ms}ms` : '';
+                meta.innerHTML = `<span>⚡ ${prov} / ${mdl}</span><span>${lat}</span>`;
+                div.appendChild(meta);
+            }
+
+            chatBox.appendChild(div);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        function sendChat() {
+            const val = inputMessage.value.trim();
+            if (!val) return;
+            appendChat("user", val);
+            ws.send(JSON.stringify({ message: val, task_type: "fast_chat" }));
+            inputMessage.value = "";
+        }
+
+        btnSend.onclick = sendChat;
+        inputMessage.onkeydown = (e) => { if (e.key === "Enter") sendChat(); };
+
+        // ── Browser speech controls ──
+        const btnVoice = document.getElementById("btn-voice");
+        let recognition;
+        let isListening = false;
+
+        if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+            const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+            recognition = new SpeechRec();
+            recognition.continuous = false;
+            recognition.interimResults = false;
+            recognition.lang = 'en-US';
+
+            recognition.onstart = () => {
+                isListening = true;
+                btnVoice.classList.add("recording");
+                audioWave.classList.add("recording");
+                inputMessage.placeholder = "Listening...";
+            };
+
+            recognition.onend = () => {
+                isListening = false;
+                btnVoice.classList.remove("recording");
+                audioWave.classList.remove("recording");
+                inputMessage.placeholder = "Ask Sara anything or speak command...";
+            };
+
+            recognition.onresult = (e) => {
+                const text = e.results[0][0].transcript;
+                inputMessage.value = text;
+                sendChat();
+            };
+
+            recognition.onerror = () => {
+                btnVoice.classList.remove("recording");
+                audioWave.classList.remove("recording");
+            };
+        } else {
+            btnVoice.style.display = "none";
+        }
+
+        btnVoice.onclick = () => {
+            if (!recognition) return;
+            if (isListening) {
+                recognition.stop();
+            } else {
+                recognition.start();
+            }
+        };
+
+        function speakText(txt) {
+            if ('speechSynthesis' in window) {
+                // Strip markdown / backticks for clean speech
+                const clean = txt.replace(/`{1,3}[\s\S]*?`{1,3}/g, "").replace(/[*_#]/g, "").trim();
+                const utter = new SpeechSynthesisUtterance(clean);
+                // Try to locate a suitable English voice
+                const voices = speechSynthesis.getVoices();
+                const englishVoice = voices.find(v => v.lang.includes("en"));
+                if (englishVoice) utter.voice = englishVoice;
+                utter.rate = 1.05;
+                speechSynthesis.speak(utter);
+            }
+        }
+
+        // ── Security Tool Suite ──
+        let toolsCache = {};
+        let activeTool = null;
+
+        async function loadTools() {
+            try {
+                const res = await fetch("/tools");
+                if (!res.ok) return;
+                const data = await res.json();
+                toolsCache = data;
+
+                const toolList = document.getElementById("tool-list");
+                toolList.innerHTML = "";
+
+                Object.keys(data).forEach((key, idx) => {
+                    const tool = data[key];
+                    const div = document.createElement("div");
+                    div.className = `tool-card ${idx === 0 ? 'active' : ''}`;
+                    div.onclick = () => selectTool(key, div);
+                    div.innerHTML = `<h4>${tool.name}</h4><p>${tool.description}</p>`;
+                    toolList.appendChild(div);
+
+                    if (idx === 0) {
+                        selectTool(key, div);
+                    }
+                });
+            } catch (err) {
+                console.error("Failed to load tools registry", err);
+            }
+        }
+
+        function selectTool(key, element) {
+            document.querySelectorAll(".tool-card").forEach(el => el.classList.remove("active"));
+            element.classList.add("active");
+            activeTool = key;
+
+            const tool = toolsCache[key];
+            document.getElementById("runner-title").textContent = `Run ${tool.name}`;
+            document.getElementById("runner-desc").textContent = tool.description;
+
+            const inputContainer = document.getElementById("runner-inputs");
+            inputContainer.innerHTML = "";
+
+            // Automatically generate inputs based on tool name rules
+            if (key === "headers_checker" || key === "tls_checker") {
+                createFormInput("domain", "Domain / URL Target", "example.com");
+            } else if (key === "dependency_scanner" || key === "code_reviewer") {
+                createFormInput("path", "Project File/Directory Path", "/home/lofy/Desktop/xhacker agent/sara-cyber-agent");
+            } else if (key === "log_analyzer") {
+                createFormInput("file_path", "Log File Path", "./logs/audit.jsonl");
+            } else if (key === "report_generator") {
+                createFormTextarea("data", "Report Source Data (JSON format)", '{"findings": []}');
+            }
+        }
+
+        function createFormInput(name, labelText, placeholder) {
+            const container = document.getElementById("runner-inputs");
+            const grp = document.createElement("div");
+            grp.className = "form-group";
+            grp.innerHTML = `
+                <label for="input-${name}">${labelText}</label>
+                <input type="text" id="input-${name}" name="${name}" placeholder="${placeholder}">
+            `;
+            container.appendChild(grp);
+        }
+
+        function createFormTextarea(name, labelText, defaultValue) {
+            const container = document.getElementById("runner-inputs");
+            const grp = document.createElement("div");
+            grp.className = "form-group";
+            grp.innerHTML = `
+                <label for="input-${name}">${labelText}</label>
+                <textarea id="input-${name}" name="${name}" rows="5">${defaultValue}</textarea>
+            `;
+            container.appendChild(grp);
+        }
+
+        const btnRunTool = document.getElementById("btn-run-tool");
+        const toolOutput = document.getElementById("tool-output");
+
+        btnRunTool.onclick = async () => {
+            if (!activeTool) return;
+            toolOutput.textContent = "Executing tool on core engine...";
+
+            // Gather inputs
+            const inputs = {};
+            const fields = document.querySelectorAll("#runner-inputs input, #runner-inputs textarea");
+            fields.forEach(f => {
+                const name = f.getAttribute("name");
+                let val = f.value;
+                if (name === "data") {
+                    try { val = JSON.parse(val); } catch(e){}
+                }
+                inputs[name] = val;
+            });
+
+            try {
+                const response = await fetch(`/tools/${activeTool}/run`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ inputs })
+                });
+                const result = await response.json();
+                toolOutput.textContent = JSON.stringify(result, null, 2);
+                loadAuditLogs();
+            } catch (err) {
+                toolOutput.textContent = JSON.stringify({ error: err.toString() }, null, 2);
+            }
+        };
+
+        // ── Audit logs loader ──
+        const auditLogView = document.getElementById("audit-log-view");
+
+        async function loadAuditLogs() {
+            try {
+                const res = await fetch("/audit?limit=30");
+                if (!res.ok) return;
+                const data = await res.json();
+                auditLogView.innerHTML = "";
+
+                if (data.events && data.events.length > 0) {
+                    data.events.forEach(ev => {
+                        const line = document.createElement("div");
+                        line.className = "log-line";
+                        
+                        const time = ev.timestamp ? ev.timestamp.substring(11, 19) : "";
+                        const evName = ev.event || "";
+                        
+                        // Mask values if needed
+                        let payloadStr = ev.payload ? JSON.stringify(ev.payload) : "";
+                        if (payloadStr.length > 80) {
+                            payloadStr = payloadStr.substring(0, 80) + "...";
+                        }
+
+                        line.innerHTML = `
+                            <span class="log-timestamp">[${time}]</span>
+                            <span class="log-tag">${evName}</span>
+                            <span class="log-body">${payloadStr}</span>
+                        `;
+                        auditLogView.appendChild(line);
+                    });
+                } else {
+                    auditLogView.innerHTML = `<div style="color: var(--text-secondary); text-align: center; margin-top: 30px;">No events recorded.</div>`;
+                }
+            } catch (err) {
+                console.error("Failed to load audit registry", err);
+            }
+        }
+
+        // ── Start setup ──
+        connect();
+        loadAuditLogs();
+    </script>
+</body>
+</html>

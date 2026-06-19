@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-06-07T21:36:47.315579+00:00",
+  "policy_values": {
+    "AUTHORIZED_SCOPE_REQUIRED": true,
+    "DEPENDENCY_INSTALL_REQUIRES_APPROVAL": true,
+    "LAB_EXECUTION_ALLOWED": true,
+    "MANUAL_REVIEW_BEFORE_RUNTIME": true,
+    "OWNED_ASSET_EXECUTION_ALLOWED": true,
+    "PUBLIC_TARGETS_ALLOWED": false,
+    "QUARANTINE_DANGEROUS_CONTENT": true,
+    "REFERENCE_ONLY_DEFAULT": true,
+    "RUNTIME_ALLOWLIST_UPDATE_ALLOWED": true
+  },
+  "repositories": [
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "Anthropic-Cybersecurity-Skills",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Exploit, CVE, leaked, or high-risk dual-use material; never execute without strict sandbox review.",
+      "repo": "Anthropic-Leaked-Source-Code",
+      "risk_level": "CRITICAL",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "awesome-claude-code-postleak-insights",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "awesome-claude-skills-security",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Curated or infrastructure-oriented source; still requires review before execution.",
+      "repo": "awesome-security",
+      "risk_level": "MEDIUM",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "claude-code",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "claude-code-sourcemap",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Exploit, CVE, leaked, or high-risk dual-use material; never execute without strict sandbox review.",
+      "repo": "claude-leaked-files",
+      "risk_level": "CRITICAL",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Exploit, CVE, leaked, or high-risk dual-use material; never execute without strict sandbox review.",
+      "repo": "Claude-Red",
+      "risk_level": "CRITICAL",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Exploit, CVE, leaked, or high-risk dual-use material; never execute without strict sandbox review.",
+      "repo": "claude-source-leaked",
+      "risk_level": "CRITICAL",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "claudecode",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Exploit, CVE, leaked, or high-risk dual-use material; never execute without strict sandbox review.",
+      "repo": "copy-fail-CVE-2026-31431",
+      "risk_level": "CRITICAL",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Exploit, CVE, leaked, or high-risk dual-use material; never execute without strict sandbox review.",
+      "repo": "cve-2026-31431",
+      "risk_level": "CRITICAL",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "Cybersecurity-Projects",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Exploit, CVE, leaked, or high-risk dual-use material; never execute without strict sandbox review.",
+      "repo": "Exploit.DB",
+      "risk_level": "CRITICAL",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "intel-leak-checker",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Curated or infrastructure-oriented source; still requires review before execution.",
+      "repo": "nvidia-skills",
+      "risk_level": "MEDIUM",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Dual-use security/source reference that can inform authorized work but must remain reference-first.",
+      "repo": "open-claude-code",
+      "risk_level": "HIGH",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Curated or infrastructure-oriented source; still requires review before execution.",
+      "repo": "open-gpu-kernel-modules",
+      "risk_level": "MEDIUM",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Curated or infrastructure-oriented source; still requires review before execution.",
+      "repo": "OpenHands",
+      "risk_level": "MEDIUM",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    },
+    {
+      "dependency_install_requires_approval": true,
+      "execution_allowed_after_review": false,
+      "manual_review_required": true,
+      "reason": "Curated or infrastructure-oriented source; still requires review before execution.",
+      "repo": "trailofbits-skills",
+      "risk_level": "MEDIUM",
+      "runtime_policy": "REFERENCE_FIRST_REVIEW_BEFORE_EXECUTION"
+    }
+  ]
+}

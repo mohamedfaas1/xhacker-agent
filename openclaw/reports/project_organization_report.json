@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-06-06T18:18:41.591450+00:00",
+  "summary": {
+    "top_level_items": 200,
+    "runtime_allowed_items": 34,
+    "reference_only_items": 166,
+    "by_kind": {
+      "directory": 48,
+      "file": 151,
+      "symlink": 1
+    },
+    "by_category": {
+      "active_runtime": 31,
+      "configuration_inventory": 5,
+      "documentation": 54,
+      "loose_source_manual_review": 41,
+      "quarantine": 1,
+      "reference_archive_or_installer": 27,
+      "reference_directory": 26,
+      "reference_notebook": 2,
+      "repo_internal_or_backup": 7,
+      "runtime_output": 3,
+      "uncategorized_manual_review": 3
+    }
+  },
+  "root_contains_only_openclaw": true,
+  "root_entries_outside_openclaw": [],
+  "actions": [
+    "Created docs/organization/PROJECT_ORGANIZATION.md.",
+    "Cataloged top-level workspace items without executing imported content.",
+    "Kept runtime paths and compatibility-sensitive archives in place.",
+    "Updated OpenClaw custody metadata to remove stale root-symlink language."
+  ],
+  "next_safe_moves": [
+    "Update tests and manifests before moving top-level archives into references/imported_archives/.",
+    "Move historical Markdown/TXT reports into docs/archive/ after confirming operator links.",
+    "Review loose top-level source files before moving them into scripts/ or references/unsafe_or_unknown/."
+  ],
+  "safety": {
+    "no_imported_execution": true,
+    "no_dependency_install": true,
+    "no_service_or_startup_changes": true,
+    "no_secret_values_read_or_printed": true
+  }
+}

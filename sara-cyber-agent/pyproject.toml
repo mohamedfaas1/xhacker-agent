@@ -1,0 +1,12 @@
+[project]
+name = "sara-cyber-agent"
+version = "1.0.0"
+description = "Multi-provider AI voice assistant with Hugging Face, Gemini, and external guard adapter."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

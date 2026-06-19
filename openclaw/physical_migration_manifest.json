@@ -1,0 +1,1622 @@
+{
+  "version": "1.0",
+  "migrated_at": "2026-06-06T17:55:52.855905+00:00",
+  "workspace_root": "/home/lofy/Desktop/xhacker agent",
+  "openclaw_root": "/home/lofy/Desktop/xhacker agent/openclaw",
+  "storage_root": "openclaw/workspace",
+  "mode": "physical_move_openclaw_only_root_symlinks_removed",
+  "executed_imported_code": false,
+  "dependency_install_performed": false,
+  "records": [
+    {
+      "name": ".agents",
+      "original_path": ".agents",
+      "stored_path": "openclaw/workspace/.agents",
+      "compatibility_link": ".agents",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/.agents"
+    },
+    {
+      "name": ".codex",
+      "original_path": ".codex",
+      "stored_path": "openclaw/workspace/.codex",
+      "compatibility_link": ".codex",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/.codex"
+    },
+    {
+      "name": ".dockerignore",
+      "original_path": ".dockerignore",
+      "stored_path": "openclaw/workspace/.dockerignore",
+      "compatibility_link": ".dockerignore",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/.dockerignore"
+    },
+    {
+      "name": ".editorconfig",
+      "original_path": ".editorconfig",
+      "stored_path": "openclaw/workspace/.editorconfig",
+      "compatibility_link": ".editorconfig",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/.editorconfig"
+    },
+    {
+      "name": ".env.example",
+      "original_path": ".env.example",
+      "stored_path": "openclaw/workspace/.env.example",
+      "compatibility_link": ".env.example",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/.env.example"
+    },
+    {
+      "name": ".env.test.example",
+      "original_path": ".env.test.example",
+      "stored_path": "openclaw/workspace/.env.test.example",
+      "compatibility_link": ".env.test.example",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/.env.test.example"
+    },
+    {
+      "name": ".git",
+      "original_path": ".git",
+      "stored_path": "openclaw/workspace/.git",
+      "compatibility_link": ".git",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/.git"
+    },
+    {
+      "name": ".github",
+      "original_path": ".github",
+      "stored_path": "openclaw/workspace/.github",
+      "compatibility_link": ".github",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/.github"
+    },
+    {
+      "name": ".gitignore",
+      "original_path": ".gitignore",
+      "stored_path": "openclaw/workspace/.gitignore",
+      "compatibility_link": ".gitignore",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/.gitignore"
+    },
+    {
+      "name": ".mcp",
+      "original_path": ".mcp",
+      "stored_path": "openclaw/workspace/.mcp",
+      "compatibility_link": ".mcp",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/.mcp"
+    },
+    {
+      "name": ".pre-commit-config.yaml",
+      "original_path": ".pre-commit-config.yaml",
+      "stored_path": "openclaw/workspace/.pre-commit-config.yaml",
+      "compatibility_link": ".pre-commit-config.yaml",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/.pre-commit-config.yaml"
+    },
+    {
+      "name": ".pytest_cache",
+      "original_path": ".pytest_cache",
+      "stored_path": "openclaw/workspace/.pytest_cache",
+      "compatibility_link": ".pytest_cache",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/.pytest_cache"
+    },
+    {
+      "name": ".venv",
+      "original_path": ".venv",
+      "stored_path": "openclaw/workspace/.venv",
+      "compatibility_link": ".venv",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/.venv"
+    },
+    {
+      "name": "__pycache__",
+      "original_path": "__pycache__",
+      "stored_path": "openclaw/workspace/__pycache__",
+      "compatibility_link": "__pycache__",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/__pycache__"
+    },
+    {
+      "name": "Agent Prompt v1.2.txt",
+      "original_path": "Agent Prompt v1.2.txt",
+      "stored_path": "openclaw/workspace/Agent Prompt v1.2.txt",
+      "compatibility_link": "Agent Prompt v1.2.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Agent Prompt v1.2.txt"
+    },
+    {
+      "name": "agenticSeek-main.zip",
+      "original_path": "agenticSeek-main.zip",
+      "stored_path": "openclaw/workspace/agenticSeek-main.zip",
+      "compatibility_link": "agenticSeek-main.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/agenticSeek-main.zip"
+    },
+    {
+      "name": "ai",
+      "original_path": "ai",
+      "stored_path": "openclaw/workspace/ai",
+      "compatibility_link": "ai",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/ai"
+    },
+    {
+      "name": "ai-manus-main.zip",
+      "original_path": "ai-manus-main.zip",
+      "stored_path": "openclaw/workspace/ai-manus-main.zip",
+      "compatibility_link": "ai-manus-main.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/ai-manus-main.zip"
+    },
+    {
+      "name": "ai_system_prompts(1).zip",
+      "original_path": "ai_system_prompts(1).zip",
+      "stored_path": "openclaw/workspace/ai_system_prompts(1).zip",
+      "compatibility_link": "ai_system_prompts(1).zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/ai_system_prompts(1).zip"
+    },
+    {
+      "name": "ai_system_prompts.zip",
+      "original_path": "ai_system_prompts.zip",
+      "stored_path": "openclaw/workspace/ai_system_prompts.zip",
+      "compatibility_link": "ai_system_prompts.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/ai_system_prompts.zip"
+    },
+    {
+      "name": "aiService.ts",
+      "original_path": "aiService.ts",
+      "stored_path": "openclaw/workspace/aiService.ts",
+      "compatibility_link": "aiService.ts",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/aiService.ts"
+    },
+    {
+      "name": "Anthropic-Leaked-Source-Code",
+      "original_path": "Anthropic-Leaked-Source-Code",
+      "stored_path": "openclaw/workspace/Anthropic-Leaked-Source-Code",
+      "compatibility_link": "Anthropic-Leaked-Source-Code",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/Anthropic-Leaked-Source-Code"
+    },
+    {
+      "name": "archive",
+      "original_path": "archive",
+      "stored_path": "openclaw/workspace/archive",
+      "compatibility_link": "archive",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/archive"
+    },
+    {
+      "name": "ARCHIVE_DOCUMENTATION.md",
+      "original_path": "ARCHIVE_DOCUMENTATION.md",
+      "stored_path": "openclaw/workspace/ARCHIVE_DOCUMENTATION.md",
+      "compatibility_link": "ARCHIVE_DOCUMENTATION.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/ARCHIVE_DOCUMENTATION.md"
+    },
+    {
+      "name": "ASUSSupportAgent_1.1.0.0.zip",
+      "original_path": "ASUSSupportAgent_1.1.0.0.zip",
+      "stored_path": "openclaw/workspace/ASUSSupportAgent_1.1.0.0.zip",
+      "compatibility_link": "ASUSSupportAgent_1.1.0.0.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/ASUSSupportAgent_1.1.0.0.zip"
+    },
+    {
+      "name": "authorized_scope.yaml",
+      "original_path": "authorized_scope.yaml",
+      "stored_path": "openclaw/workspace/authorized_scope.yaml",
+      "compatibility_link": "authorized_scope.yaml",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/authorized_scope.yaml"
+    },
+    {
+      "name": "awesome-claude-code-postleak-insights",
+      "original_path": "awesome-claude-code-postleak-insights",
+      "stored_path": "openclaw/workspace/awesome-claude-code-postleak-insights",
+      "compatibility_link": "awesome-claude-code-postleak-insights",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/awesome-claude-code-postleak-insights"
+    },
+    {
+      "name": "backups",
+      "original_path": "backups",
+      "stored_path": "openclaw/workspace/backups",
+      "compatibility_link": "backups",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/backups"
+    },
+    {
+      "name": "buf.yaml",
+      "original_path": "buf.yaml",
+      "stored_path": "openclaw/workspace/buf.yaml",
+      "compatibility_link": "buf.yaml",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/buf.yaml"
+    },
+    {
+      "name": "claude-code",
+      "original_path": "claude-code",
+      "stored_path": "openclaw/workspace/claude-code",
+      "compatibility_link": "claude-code",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/claude-code"
+    },
+    {
+      "name": "claude-code-source-code-leak-main.zip",
+      "original_path": "claude-code-source-code-leak-main.zip",
+      "stored_path": "openclaw/workspace/claude-code-source-code-leak-main.zip",
+      "compatibility_link": "claude-code-source-code-leak-main.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/claude-code-source-code-leak-main.zip"
+    },
+    {
+      "name": "claude-code-sourcemap",
+      "original_path": "claude-code-sourcemap",
+      "stored_path": "openclaw/workspace/claude-code-sourcemap",
+      "compatibility_link": "claude-code-sourcemap",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/claude-code-sourcemap"
+    },
+    {
+      "name": "claude-leaked-files",
+      "original_path": "claude-leaked-files",
+      "stored_path": "openclaw/workspace/claude-leaked-files",
+      "compatibility_link": "claude-leaked-files",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/claude-leaked-files"
+    },
+    {
+      "name": "claude-source-leaked",
+      "original_path": "claude-source-leaked",
+      "stored_path": "openclaw/workspace/claude-source-leaked",
+      "compatibility_link": "claude-source-leaked",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/claude-source-leaked"
+    },
+    {
+      "name": "claudecode",
+      "original_path": "claudecode",
+      "stored_path": "openclaw/workspace/claudecode",
+      "compatibility_link": "claudecode",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/claudecode"
+    },
+    {
+      "name": "COMPLETE_PROJECT_MAP.md",
+      "original_path": "COMPLETE_PROJECT_MAP.md",
+      "stored_path": "openclaw/workspace/COMPLETE_PROJECT_MAP.md",
+      "compatibility_link": "COMPLETE_PROJECT_MAP.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/COMPLETE_PROJECT_MAP.md"
+    },
+    {
+      "name": "COMPLETION_REPORT.md",
+      "original_path": "COMPLETION_REPORT.md",
+      "stored_path": "openclaw/workspace/COMPLETION_REPORT.md",
+      "compatibility_link": "COMPLETION_REPORT.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/COMPLETION_REPORT.md"
+    },
+    {
+      "name": "comprehensive_security_prompt.py",
+      "original_path": "comprehensive_security_prompt.py",
+      "stored_path": "openclaw/workspace/comprehensive_security_prompt.py",
+      "compatibility_link": "comprehensive_security_prompt.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/comprehensive_security_prompt.py"
+    },
+    {
+      "name": "conductor-orchestrator-superpowers-master.zip",
+      "original_path": "conductor-orchestrator-superpowers-master.zip",
+      "stored_path": "openclaw/workspace/conductor-orchestrator-superpowers-master.zip",
+      "compatibility_link": "conductor-orchestrator-superpowers-master.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/conductor-orchestrator-superpowers-master.zip"
+    },
+    {
+      "name": "conftest.py",
+      "original_path": "conftest.py",
+      "stored_path": "openclaw/workspace/conftest.py",
+      "compatibility_link": "conftest.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/conftest.py"
+    },
+    {
+      "name": "Content Missing or Unclear",
+      "original_path": "Content Missing or Unclear",
+      "stored_path": "openclaw/workspace/Content Missing or Unclear",
+      "compatibility_link": "Content Missing or Unclear",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/Content Missing or Unclear"
+    },
+    {
+      "name": "Content Missing or Unclear.zip",
+      "original_path": "Content Missing or Unclear.zip",
+      "stored_path": "openclaw/workspace/Content Missing or Unclear.zip",
+      "compatibility_link": "Content Missing or Unclear.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Content Missing or Unclear.zip"
+    },
+    {
+      "name": "copy-fail-CVE-2026-31431",
+      "original_path": "copy-fail-CVE-2026-31431",
+      "stored_path": "openclaw/workspace/copy-fail-CVE-2026-31431",
+      "compatibility_link": "copy-fail-CVE-2026-31431",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/copy-fail-CVE-2026-31431"
+    },
+    {
+      "name": "CURRENT_STATUS.md",
+      "original_path": "CURRENT_STATUS.md",
+      "stored_path": "openclaw/workspace/CURRENT_STATUS.md",
+      "compatibility_link": "CURRENT_STATUS.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/CURRENT_STATUS.md"
+    },
+    {
+      "name": "Cursor-2.6.22-x86_64.AppImage",
+      "original_path": "Cursor-2.6.22-x86_64.AppImage",
+      "stored_path": "openclaw/workspace/Cursor-2.6.22-x86_64.AppImage",
+      "compatibility_link": "Cursor-2.6.22-x86_64.AppImage",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Cursor-2.6.22-x86_64.AppImage"
+    },
+    {
+      "name": "cve-2026-31431",
+      "original_path": "cve-2026-31431",
+      "stored_path": "openclaw/workspace/cve-2026-31431",
+      "compatibility_link": "cve-2026-31431",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/cve-2026-31431"
+    },
+    {
+      "name": "db.ts",
+      "original_path": "db.ts",
+      "stored_path": "openclaw/workspace/db.ts",
+      "compatibility_link": "db.ts",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/db.ts"
+    },
+    {
+      "name": "deploy.sh",
+      "original_path": "deploy.sh",
+      "stored_path": "openclaw/workspace/deploy.sh",
+      "compatibility_link": "deploy.sh",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/deploy.sh"
+    },
+    {
+      "name": "DETAILED_FILE_INVENTORY.md",
+      "original_path": "DETAILED_FILE_INVENTORY.md",
+      "stored_path": "openclaw/workspace/DETAILED_FILE_INVENTORY.md",
+      "compatibility_link": "DETAILED_FILE_INVENTORY.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/DETAILED_FILE_INVENTORY.md"
+    },
+    {
+      "name": "development",
+      "original_path": "development",
+      "stored_path": "openclaw/workspace/development",
+      "compatibility_link": "development",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/development"
+    },
+    {
+      "name": "docker",
+      "original_path": "docker",
+      "stored_path": "openclaw/workspace/docker",
+      "compatibility_link": "docker",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/docker"
+    },
+    {
+      "name": "docker-compose.production.yml",
+      "original_path": "docker-compose.production.yml",
+      "stored_path": "openclaw/workspace/docker-compose.production.yml",
+      "compatibility_link": "docker-compose.production.yml",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/docker-compose.production.yml"
+    },
+    {
+      "name": "Dockerfile.production",
+      "original_path": "Dockerfile.production",
+      "stored_path": "openclaw/workspace/Dockerfile.production",
+      "compatibility_link": "Dockerfile.production",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Dockerfile.production"
+    },
+    {
+      "name": "docs",
+      "original_path": "docs",
+      "stored_path": "openclaw/workspace/docs",
+      "compatibility_link": "docs",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/docs"
+    },
+    {
+      "name": "env.ts",
+      "original_path": "env.ts",
+      "stored_path": "openclaw/workspace/env.ts",
+      "compatibility_link": "env.ts",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/env.ts"
+    },
+    {
+      "name": "Exploit.DB",
+      "original_path": "Exploit.DB",
+      "stored_path": "openclaw/workspace/Exploit.DB",
+      "compatibility_link": "Exploit.DB",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/Exploit.DB"
+    },
+    {
+      "name": "EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "original_path": "EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "stored_path": "openclaw/workspace/EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "compatibility_link": "EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/EXTREME_DETAILED_CODE_DOCUMENTATION.md"
+    },
+    {
+      "name": "files.zip",
+      "original_path": "files.zip",
+      "stored_path": "openclaw/workspace/files.zip",
+      "compatibility_link": "files.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/files.zip"
+    },
+    {
+      "name": "FINAL_INTEGRATION_SUMMARY.md",
+      "original_path": "FINAL_INTEGRATION_SUMMARY.md",
+      "stored_path": "openclaw/workspace/FINAL_INTEGRATION_SUMMARY.md",
+      "compatibility_link": "FINAL_INTEGRATION_SUMMARY.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/FINAL_INTEGRATION_SUMMARY.md"
+    },
+    {
+      "name": "finetune.py",
+      "original_path": "finetune.py",
+      "stored_path": "openclaw/workspace/finetune.py",
+      "compatibility_link": "finetune.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/finetune.py"
+    },
+    {
+      "name": "frameworks",
+      "original_path": "frameworks",
+      "stored_path": "openclaw/workspace/frameworks",
+      "compatibility_link": "frameworks",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/frameworks"
+    },
+    {
+      "name": "Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "original_path": "Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "stored_path": "openclaw/workspace/Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "compatibility_link": "Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb"
+    },
+    {
+      "name": "HARDENING_EXECUTION_REPORT.md",
+      "original_path": "HARDENING_EXECUTION_REPORT.md",
+      "stored_path": "openclaw/workspace/HARDENING_EXECUTION_REPORT.md",
+      "compatibility_link": "HARDENING_EXECUTION_REPORT.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/HARDENING_EXECUTION_REPORT.md"
+    },
+    {
+      "name": "hexstrike-ai-master.zip",
+      "original_path": "hexstrike-ai-master.zip",
+      "stored_path": "openclaw/workspace/hexstrike-ai-master.zip",
+      "compatibility_link": "hexstrike-ai-master.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/hexstrike-ai-master.zip"
+    },
+    {
+      "name": "HMS-DELIVERY.md",
+      "original_path": "HMS-DELIVERY.md",
+      "stored_path": "openclaw/workspace/HMS-DELIVERY.md",
+      "compatibility_link": "HMS-DELIVERY.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/HMS-DELIVERY.md"
+    },
+    {
+      "name": "IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "original_path": "IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "stored_path": "openclaw/workspace/IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "compatibility_link": "IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md"
+    },
+    {
+      "name": "infer.py",
+      "original_path": "infer.py",
+      "stored_path": "openclaw/workspace/infer.py",
+      "compatibility_link": "infer.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/infer.py"
+    },
+    {
+      "name": "INSTALL_PHASES_7_8_9.md",
+      "original_path": "INSTALL_PHASES_7_8_9.md",
+      "stored_path": "openclaw/workspace/INSTALL_PHASES_7_8_9.md",
+      "compatibility_link": "INSTALL_PHASES_7_8_9.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/INSTALL_PHASES_7_8_9.md"
+    },
+    {
+      "name": "INTEGRATION_SUCCESS.md",
+      "original_path": "INTEGRATION_SUCCESS.md",
+      "stored_path": "openclaw/workspace/INTEGRATION_SUCCESS.md",
+      "compatibility_link": "INTEGRATION_SUCCESS.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/INTEGRATION_SUCCESS.md"
+    },
+    {
+      "name": "intel-leak-checker",
+      "original_path": "intel-leak-checker",
+      "stored_path": "openclaw/workspace/intel-leak-checker",
+      "compatibility_link": "intel-leak-checker",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/intel-leak-checker"
+    },
+    {
+      "name": "Kimi_Agent_WORM-AI Activation Directive.zip",
+      "original_path": "Kimi_Agent_WORM-AI Activation Directive.zip",
+      "stored_path": "openclaw/workspace/Kimi_Agent_WORM-AI Activation Directive.zip",
+      "compatibility_link": "Kimi_Agent_WORM-AI Activation Directive.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Kimi_Agent_WORM-AI Activation Directive.zip"
+    },
+    {
+      "name": "Kimi_Agent_أرشيفات استخراج آمن",
+      "original_path": "Kimi_Agent_أرشيفات استخراج آمن",
+      "stored_path": "openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن",
+      "compatibility_link": "Kimi_Agent_أرشيفات استخراج آمن",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن"
+    },
+    {
+      "name": "Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "original_path": "Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "stored_path": "openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "compatibility_link": "Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن.zip"
+    },
+    {
+      "name": "LICENSE",
+      "original_path": "LICENSE",
+      "stored_path": "openclaw/workspace/LICENSE",
+      "compatibility_link": "LICENSE",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/LICENSE"
+    },
+    {
+      "name": "logs",
+      "original_path": "logs",
+      "stored_path": "openclaw/workspace/logs",
+      "compatibility_link": "logs",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/logs"
+    },
+    {
+      "name": "main.py",
+      "original_path": "main.py",
+      "stored_path": "openclaw/workspace/main.py",
+      "compatibility_link": "main.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/main.py"
+    },
+    {
+      "name": "merge_config.yaml",
+      "original_path": "merge_config.yaml",
+      "stored_path": "openclaw/workspace/merge_config.yaml",
+      "compatibility_link": "merge_config.yaml",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/merge_config.yaml"
+    },
+    {
+      "name": "model_inventory.json",
+      "original_path": "model_inventory.json",
+      "stored_path": "openclaw/workspace/model_inventory.json",
+      "compatibility_link": "model_inventory.json",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/model_inventory.json"
+    },
+    {
+      "name": "models",
+      "original_path": "models",
+      "stored_path": "openclaw/workspace/models",
+      "compatibility_link": "models",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/models"
+    },
+    {
+      "name": "ms-python.python-2026.2.0.vsix",
+      "original_path": "ms-python.python-2026.2.0.vsix",
+      "stored_path": "openclaw/workspace/ms-python.python-2026.2.0.vsix",
+      "compatibility_link": "ms-python.python-2026.2.0.vsix",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/ms-python.python-2026.2.0.vsix"
+    },
+    {
+      "name": "New Folder",
+      "original_path": "New Folder",
+      "stored_path": "openclaw/workspace/New Folder",
+      "compatibility_link": "New Folder",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/New Folder"
+    },
+    {
+      "name": "open-claude-code",
+      "original_path": "open-claude-code",
+      "stored_path": "openclaw/workspace/open-claude-code",
+      "compatibility_link": "open-claude-code",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/open-claude-code"
+    },
+    {
+      "name": "open-gpu-kernel-modules",
+      "original_path": "open-gpu-kernel-modules",
+      "stored_path": "openclaw/workspace/open-gpu-kernel-modules",
+      "compatibility_link": "open-gpu-kernel-modules",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/open-gpu-kernel-modules"
+    },
+    {
+      "name": "opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "original_path": "opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "stored_path": "openclaw/workspace/opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "compatibility_link": "opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part"
+    },
+    {
+      "name": "opencode-desktop-linux-amd64(1).deb",
+      "original_path": "opencode-desktop-linux-amd64(1).deb",
+      "stored_path": "openclaw/workspace/opencode-desktop-linux-amd64(1).deb",
+      "compatibility_link": "opencode-desktop-linux-amd64(1).deb",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/opencode-desktop-linux-amd64(1).deb"
+    },
+    {
+      "name": "OpenDevin.OpenDevin-main.zip",
+      "original_path": "OpenDevin.OpenDevin-main.zip",
+      "stored_path": "openclaw/workspace/OpenDevin.OpenDevin-main.zip",
+      "compatibility_link": "OpenDevin.OpenDevin-main.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/OpenDevin.OpenDevin-main.zip"
+    },
+    {
+      "name": "OpenHands",
+      "original_path": "OpenHands",
+      "stored_path": "openclaw/workspace/OpenHands",
+      "compatibility_link": "OpenHands",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/OpenHands"
+    },
+    {
+      "name": "OpenManus-main.zip",
+      "original_path": "OpenManus-main.zip",
+      "stored_path": "openclaw/workspace/OpenManus-main.zip",
+      "compatibility_link": "OpenManus-main.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/OpenManus-main.zip"
+    },
+    {
+      "name": "password_checker.py",
+      "original_path": "password_checker.py",
+      "stored_path": "openclaw/workspace/password_checker.py",
+      "compatibility_link": "password_checker.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/password_checker.py"
+    },
+    {
+      "name": "PHASE10_SUMMARY.txt",
+      "original_path": "PHASE10_SUMMARY.txt",
+      "stored_path": "openclaw/workspace/PHASE10_SUMMARY.txt",
+      "compatibility_link": "PHASE10_SUMMARY.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PHASE10_SUMMARY.txt"
+    },
+    {
+      "name": "PHASE3_DONE.txt",
+      "original_path": "PHASE3_DONE.txt",
+      "stored_path": "openclaw/workspace/PHASE3_DONE.txt",
+      "compatibility_link": "PHASE3_DONE.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PHASE3_DONE.txt"
+    },
+    {
+      "name": "PHASE5_SUMMARY.txt",
+      "original_path": "PHASE5_SUMMARY.txt",
+      "stored_path": "openclaw/workspace/PHASE5_SUMMARY.txt",
+      "compatibility_link": "PHASE5_SUMMARY.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PHASE5_SUMMARY.txt"
+    },
+    {
+      "name": "PHASE6_DONE.txt",
+      "original_path": "PHASE6_DONE.txt",
+      "stored_path": "openclaw/workspace/PHASE6_DONE.txt",
+      "compatibility_link": "PHASE6_DONE.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PHASE6_DONE.txt"
+    },
+    {
+      "name": "PHASE6_SUMMARY.txt",
+      "original_path": "PHASE6_SUMMARY.txt",
+      "stored_path": "openclaw/workspace/PHASE6_SUMMARY.txt",
+      "compatibility_link": "PHASE6_SUMMARY.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PHASE6_SUMMARY.txt"
+    },
+    {
+      "name": "PHASE7_8_9_SUMMARY.txt",
+      "original_path": "PHASE7_8_9_SUMMARY.txt",
+      "stored_path": "openclaw/workspace/PHASE7_8_9_SUMMARY.txt",
+      "compatibility_link": "PHASE7_8_9_SUMMARY.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PHASE7_8_9_SUMMARY.txt"
+    },
+    {
+      "name": "PHASES_7_8_9_DONE.txt",
+      "original_path": "PHASES_7_8_9_DONE.txt",
+      "stored_path": "openclaw/workspace/PHASES_7_8_9_DONE.txt",
+      "compatibility_link": "PHASES_7_8_9_DONE.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PHASES_7_8_9_DONE.txt"
+    },
+    {
+      "name": "port_scanner.py",
+      "original_path": "port_scanner.py",
+      "stored_path": "openclaw/workspace/port_scanner.py",
+      "compatibility_link": "port_scanner.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/port_scanner.py"
+    },
+    {
+      "name": "port_scanner.sh",
+      "original_path": "port_scanner.sh",
+      "stored_path": "openclaw/workspace/port_scanner.sh",
+      "compatibility_link": "port_scanner.sh",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/port_scanner.sh"
+    },
+    {
+      "name": "PowerTrader-AI-Binance-Version-main.zip",
+      "original_path": "PowerTrader-AI-Binance-Version-main.zip",
+      "stored_path": "openclaw/workspace/PowerTrader-AI-Binance-Version-main.zip",
+      "compatibility_link": "PowerTrader-AI-Binance-Version-main.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PowerTrader-AI-Binance-Version-main.zip"
+    },
+    {
+      "name": "PROJECT_ANALYSIS_REPORT.md",
+      "original_path": "PROJECT_ANALYSIS_REPORT.md",
+      "stored_path": "openclaw/workspace/PROJECT_ANALYSIS_REPORT.md",
+      "compatibility_link": "PROJECT_ANALYSIS_REPORT.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PROJECT_ANALYSIS_REPORT.md"
+    },
+    {
+      "name": "PROJECT_INDEX.md",
+      "original_path": "PROJECT_INDEX.md",
+      "stored_path": "openclaw/workspace/PROJECT_INDEX.md",
+      "compatibility_link": "PROJECT_INDEX.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PROJECT_INDEX.md"
+    },
+    {
+      "name": "PROJECT_STATUS.md",
+      "original_path": "PROJECT_STATUS.md",
+      "stored_path": "openclaw/workspace/PROJECT_STATUS.md",
+      "compatibility_link": "PROJECT_STATUS.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PROJECT_STATUS.md"
+    },
+    {
+      "name": "PROJECT_STRUCTURE.md",
+      "original_path": "PROJECT_STRUCTURE.md",
+      "stored_path": "openclaw/workspace/PROJECT_STRUCTURE.md",
+      "compatibility_link": "PROJECT_STRUCTURE.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PROJECT_STRUCTURE.md"
+    },
+    {
+      "name": "PROJECT_SUMMARY.md",
+      "original_path": "PROJECT_SUMMARY.md",
+      "stored_path": "openclaw/workspace/PROJECT_SUMMARY.md",
+      "compatibility_link": "PROJECT_SUMMARY.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/PROJECT_SUMMARY.md"
+    },
+    {
+      "name": "Prompt.txt",
+      "original_path": "Prompt.txt",
+      "stored_path": "openclaw/workspace/Prompt.txt",
+      "compatibility_link": "Prompt.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/Prompt.txt"
+    },
+    {
+      "name": "pytest.ini",
+      "original_path": "pytest.ini",
+      "stored_path": "openclaw/workspace/pytest.ini",
+      "compatibility_link": "pytest.ini",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/pytest.ini"
+    },
+    {
+      "name": "qoder_amd64.deb",
+      "original_path": "qoder_amd64.deb",
+      "stored_path": "openclaw/workspace/qoder_amd64.deb",
+      "compatibility_link": "qoder_amd64.deb",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/qoder_amd64.deb"
+    },
+    {
+      "name": "quarantine",
+      "original_path": "quarantine",
+      "stored_path": "openclaw/workspace/quarantine",
+      "compatibility_link": "quarantine",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/quarantine"
+    },
+    {
+      "name": "QUICK_REFERENCE.md",
+      "original_path": "QUICK_REFERENCE.md",
+      "stored_path": "openclaw/workspace/QUICK_REFERENCE.md",
+      "compatibility_link": "QUICK_REFERENCE.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/QUICK_REFERENCE.md"
+    },
+    {
+      "name": "QUICK_START_GUIDE.md",
+      "original_path": "QUICK_START_GUIDE.md",
+      "stored_path": "openclaw/workspace/QUICK_START_GUIDE.md",
+      "compatibility_link": "QUICK_START_GUIDE.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/QUICK_START_GUIDE.md"
+    },
+    {
+      "name": "README.md",
+      "original_path": "README.md",
+      "stored_path": "openclaw/workspace/README.md",
+      "compatibility_link": "README.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/README.md"
+    },
+    {
+      "name": "README_old.md",
+      "original_path": "README_old.md",
+      "stored_path": "openclaw/workspace/README_old.md",
+      "compatibility_link": "README_old.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/README_old.md"
+    },
+    {
+      "name": "README_PHASES_7_8_9.md",
+      "original_path": "README_PHASES_7_8_9.md",
+      "stored_path": "openclaw/workspace/README_PHASES_7_8_9.md",
+      "compatibility_link": "README_PHASES_7_8_9.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/README_PHASES_7_8_9.md"
+    },
+    {
+      "name": "redcode-red-team(1).zip",
+      "original_path": "redcode-red-team(1).zip",
+      "stored_path": "openclaw/workspace/redcode-red-team(1).zip",
+      "compatibility_link": "redcode-red-team(1).zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/redcode-red-team(1).zip"
+    },
+    {
+      "name": "redcode-red-team(2).zip",
+      "original_path": "redcode-red-team(2).zip",
+      "stored_path": "openclaw/workspace/redcode-red-team(2).zip",
+      "compatibility_link": "redcode-red-team(2).zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/redcode-red-team(2).zip"
+    },
+    {
+      "name": "redcode-red-team.zip",
+      "original_path": "redcode-red-team.zip",
+      "stored_path": "openclaw/workspace/redcode-red-team.zip",
+      "compatibility_link": "redcode-red-team.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/redcode-red-team.zip"
+    },
+    {
+      "name": "redcode-repo",
+      "original_path": "redcode-repo",
+      "stored_path": "openclaw/workspace/redcode-repo",
+      "compatibility_link": "redcode-repo",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/redcode-repo"
+    },
+    {
+      "name": "REFACTORING_PLAN.md",
+      "original_path": "REFACTORING_PLAN.md",
+      "stored_path": "openclaw/workspace/REFACTORING_PLAN.md",
+      "compatibility_link": "REFACTORING_PLAN.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/REFACTORING_PLAN.md"
+    },
+    {
+      "name": "references",
+      "original_path": "references",
+      "stored_path": "openclaw/workspace/references",
+      "compatibility_link": "references",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/references"
+    },
+    {
+      "name": "reports",
+      "original_path": "reports",
+      "stored_path": "openclaw/workspace/reports",
+      "compatibility_link": "reports",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/reports"
+    },
+    {
+      "name": "requirements",
+      "original_path": "requirements",
+      "stored_path": "openclaw/workspace/requirements",
+      "compatibility_link": "requirements",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/requirements"
+    },
+    {
+      "name": "requirements-unified.txt",
+      "original_path": "requirements-unified.txt",
+      "stored_path": "openclaw/workspace/requirements-unified.txt",
+      "compatibility_link": "requirements-unified.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/requirements-unified.txt"
+    },
+    {
+      "name": "requirements.txt",
+      "original_path": "requirements.txt",
+      "stored_path": "openclaw/workspace/requirements.txt",
+      "compatibility_link": "requirements.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/requirements.txt"
+    },
+    {
+      "name": "requirements_core.txt",
+      "original_path": "requirements_core.txt",
+      "stored_path": "openclaw/workspace/requirements_core.txt",
+      "compatibility_link": "requirements_core.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/requirements_core.txt"
+    },
+    {
+      "name": "requirements_minimal.txt",
+      "original_path": "requirements_minimal.txt",
+      "stored_path": "openclaw/workspace/requirements_minimal.txt",
+      "compatibility_link": "requirements_minimal.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/requirements_minimal.txt"
+    },
+    {
+      "name": "RISKS_AND_FIXES.md",
+      "original_path": "RISKS_AND_FIXES.md",
+      "stored_path": "openclaw/workspace/RISKS_AND_FIXES.md",
+      "compatibility_link": "RISKS_AND_FIXES.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/RISKS_AND_FIXES.md"
+    },
+    {
+      "name": "routers.ts",
+      "original_path": "routers.ts",
+      "stored_path": "openclaw/workspace/routers.ts",
+      "compatibility_link": "routers.ts",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/routers.ts"
+    },
+    {
+      "name": "run_all_tests.sh",
+      "original_path": "run_all_tests.sh",
+      "stored_path": "openclaw/workspace/run_all_tests.sh",
+      "compatibility_link": "run_all_tests.sh",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/run_all_tests.sh"
+    },
+    {
+      "name": "RUN_GUIDE.md",
+      "original_path": "RUN_GUIDE.md",
+      "stored_path": "openclaw/workspace/RUN_GUIDE.md",
+      "compatibility_link": "RUN_GUIDE.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/RUN_GUIDE.md"
+    },
+    {
+      "name": "RUN_SARA.md",
+      "original_path": "RUN_SARA.md",
+      "stored_path": "openclaw/workspace/RUN_SARA.md",
+      "compatibility_link": "RUN_SARA.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/RUN_SARA.md"
+    },
+    {
+      "name": "RUNBOOK.md",
+      "original_path": "RUNBOOK.md",
+      "stored_path": "openclaw/workspace/RUNBOOK.md",
+      "compatibility_link": "RUNBOOK.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/RUNBOOK.md"
+    },
+    {
+      "name": "runtime",
+      "original_path": "runtime",
+      "stored_path": "openclaw/workspace/runtime",
+      "compatibility_link": "runtime",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/runtime"
+    },
+    {
+      "name": "RUNTIME_BOUNDARIES.md",
+      "original_path": "RUNTIME_BOUNDARIES.md",
+      "stored_path": "openclaw/workspace/RUNTIME_BOUNDARIES.md",
+      "compatibility_link": "RUNTIME_BOUNDARIES.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/RUNTIME_BOUNDARIES.md"
+    },
+    {
+      "name": "SAFE_MODE.md",
+      "original_path": "SAFE_MODE.md",
+      "stored_path": "openclaw/workspace/SAFE_MODE.md",
+      "compatibility_link": "SAFE_MODE.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/SAFE_MODE.md"
+    },
+    {
+      "name": "sara",
+      "original_path": "sara",
+      "stored_path": "openclaw/workspace/sara",
+      "compatibility_link": "sara",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/sara"
+    },
+    {
+      "name": "sara-xhacker.service.example",
+      "original_path": "sara-xhacker.service.example",
+      "stored_path": "openclaw/workspace/sara-xhacker.service.example",
+      "compatibility_link": "sara-xhacker.service.example",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/sara-xhacker.service.example"
+    },
+    {
+      "name": "SARA_ANALYSIS.md",
+      "original_path": "SARA_ANALYSIS.md",
+      "stored_path": "openclaw/workspace/SARA_ANALYSIS.md",
+      "compatibility_link": "SARA_ANALYSIS.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/SARA_ANALYSIS.md"
+    },
+    {
+      "name": "sara_cli.py",
+      "original_path": "sara_cli.py",
+      "stored_path": "openclaw/workspace/sara_cli.py",
+      "compatibility_link": "sara_cli.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/sara_cli.py"
+    },
+    {
+      "name": "SARA_FINAL.md",
+      "original_path": "SARA_FINAL.md",
+      "stored_path": "openclaw/workspace/SARA_FINAL.md",
+      "compatibility_link": "SARA_FINAL.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/SARA_FINAL.md"
+    },
+    {
+      "name": "sara_ollama_cli.py",
+      "original_path": "sara_ollama_cli.py",
+      "stored_path": "openclaw/workspace/sara_ollama_cli.py",
+      "compatibility_link": "sara_ollama_cli.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/sara_ollama_cli.py"
+    },
+    {
+      "name": "SARA_SYSTEM_PROMPT.md",
+      "original_path": "SARA_SYSTEM_PROMPT.md",
+      "stored_path": "openclaw/workspace/SARA_SYSTEM_PROMPT.md",
+      "compatibility_link": "SARA_SYSTEM_PROMPT.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/SARA_SYSTEM_PROMPT.md"
+    },
+    {
+      "name": "schema.ts",
+      "original_path": "schema.ts",
+      "stored_path": "openclaw/workspace/schema.ts",
+      "compatibility_link": "schema.ts",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/schema.ts"
+    },
+    {
+      "name": "scripts",
+      "original_path": "scripts",
+      "stored_path": "openclaw/workspace/scripts",
+      "compatibility_link": "scripts",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/scripts"
+    },
+    {
+      "name": "SECRETS_REVIEW.md",
+      "original_path": "SECRETS_REVIEW.md",
+      "stored_path": "openclaw/workspace/SECRETS_REVIEW.md",
+      "compatibility_link": "SECRETS_REVIEW.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/SECRETS_REVIEW.md"
+    },
+    {
+      "name": "security",
+      "original_path": "security",
+      "stored_path": "openclaw/workspace/security",
+      "compatibility_link": "security",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/security"
+    },
+    {
+      "name": "security_voice_assistant_system.py",
+      "original_path": "security_voice_assistant_system.py",
+      "stored_path": "openclaw/workspace/security_voice_assistant_system.py",
+      "compatibility_link": "security_voice_assistant_system.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/security_voice_assistant_system.py"
+    },
+    {
+      "name": "services",
+      "original_path": "services",
+      "stored_path": "openclaw/workspace/services",
+      "compatibility_link": "services",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/services"
+    },
+    {
+      "name": "setup.sh",
+      "original_path": "setup.sh",
+      "stored_path": "openclaw/workspace/setup.sh",
+      "compatibility_link": "setup.sh",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/setup.sh"
+    },
+    {
+      "name": "setup_phases_7_8_9.sh",
+      "original_path": "setup_phases_7_8_9.sh",
+      "stored_path": "openclaw/workspace/setup_phases_7_8_9.sh",
+      "compatibility_link": "setup_phases_7_8_9.sh",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/setup_phases_7_8_9.sh"
+    },
+    {
+      "name": "setup_redcode.sh",
+      "original_path": "setup_redcode.sh",
+      "stored_path": "openclaw/workspace/setup_redcode.sh",
+      "compatibility_link": "setup_redcode.sh",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/setup_redcode.sh"
+    },
+    {
+      "name": "similarweb-analytics.zip",
+      "original_path": "similarweb-analytics.zip",
+      "stored_path": "openclaw/workspace/similarweb-analytics.zip",
+      "compatibility_link": "similarweb-analytics.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/similarweb-analytics.zip"
+    },
+    {
+      "name": "skill-creator.zip",
+      "original_path": "skill-creator.zip",
+      "stored_path": "openclaw/workspace/skill-creator.zip",
+      "compatibility_link": "skill-creator.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/skill-creator.zip"
+    },
+    {
+      "name": "START_HERE.md",
+      "original_path": "START_HERE.md",
+      "stored_path": "openclaw/workspace/START_HERE.md",
+      "compatibility_link": "START_HERE.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/START_HERE.md"
+    },
+    {
+      "name": "start_sara.py",
+      "original_path": "start_sara.py",
+      "stored_path": "openclaw/workspace/start_sara.py",
+      "compatibility_link": "start_sara.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/start_sara.py"
+    },
+    {
+      "name": "start_sara.sh",
+      "original_path": "start_sara.sh",
+      "stored_path": "openclaw/workspace/start_sara.sh",
+      "compatibility_link": "start_sara.sh",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/start_sara.sh"
+    },
+    {
+      "name": "START_SARA_README.md",
+      "original_path": "START_SARA_README.md",
+      "stored_path": "openclaw/workspace/START_SARA_README.md",
+      "compatibility_link": "START_SARA_README.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/START_SARA_README.md"
+    },
+    {
+      "name": "subdomain_enum.py",
+      "original_path": "subdomain_enum.py",
+      "stored_path": "openclaw/workspace/subdomain_enum.py",
+      "compatibility_link": "subdomain_enum.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/subdomain_enum.py"
+    },
+    {
+      "name": "SYSTEM_DIAGRAM.md",
+      "original_path": "SYSTEM_DIAGRAM.md",
+      "stored_path": "openclaw/workspace/SYSTEM_DIAGRAM.md",
+      "compatibility_link": "SYSTEM_DIAGRAM.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/SYSTEM_DIAGRAM.md"
+    },
+    {
+      "name": "TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "original_path": "TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "stored_path": "openclaw/workspace/TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "compatibility_link": "TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/TASK_32.1_IMPLEMENTATION_SUMMARY.md"
+    },
+    {
+      "name": "TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "original_path": "TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "stored_path": "openclaw/workspace/TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "compatibility_link": "TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/TASK_5_IMPLEMENTATION_SUMMARY.md"
+    },
+    {
+      "name": "test_analysis_agent.py",
+      "original_path": "test_analysis_agent.py",
+      "stored_path": "openclaw/workspace/test_analysis_agent.py",
+      "compatibility_link": "test_analysis_agent.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_analysis_agent.py"
+    },
+    {
+      "name": "test_code_review.py",
+      "original_path": "test_code_review.py",
+      "stored_path": "openclaw/workspace/test_code_review.py",
+      "compatibility_link": "test_code_review.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_code_review.py"
+    },
+    {
+      "name": "test_coding_agent.py",
+      "original_path": "test_coding_agent.py",
+      "stored_path": "openclaw/workspace/test_coding_agent.py",
+      "compatibility_link": "test_coding_agent.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_coding_agent.py"
+    },
+    {
+      "name": "test_confirmation_ux.py",
+      "original_path": "test_confirmation_ux.py",
+      "stored_path": "openclaw/workspace/test_confirmation_ux.py",
+      "compatibility_link": "test_confirmation_ux.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_confirmation_ux.py"
+    },
+    {
+      "name": "test_governance_scope.py",
+      "original_path": "test_governance_scope.py",
+      "stored_path": "openclaw/workspace/test_governance_scope.py",
+      "compatibility_link": "test_governance_scope.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_governance_scope.py"
+    },
+    {
+      "name": "test_live_authorized_tooling.py",
+      "original_path": "test_live_authorized_tooling.py",
+      "stored_path": "openclaw/workspace/test_live_authorized_tooling.py",
+      "compatibility_link": "test_live_authorized_tooling.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_live_authorized_tooling.py"
+    },
+    {
+      "name": "test_llm_backend.py",
+      "original_path": "test_llm_backend.py",
+      "stored_path": "openclaw/workspace/test_llm_backend.py",
+      "compatibility_link": "test_llm_backend.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_llm_backend.py"
+    },
+    {
+      "name": "test_memory",
+      "original_path": "test_memory",
+      "stored_path": "openclaw/workspace/test_memory",
+      "compatibility_link": "test_memory",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/test_memory"
+    },
+    {
+      "name": "test_memory_system.py",
+      "original_path": "test_memory_system.py",
+      "stored_path": "openclaw/workspace/test_memory_system.py",
+      "compatibility_link": "test_memory_system.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_memory_system.py"
+    },
+    {
+      "name": "test_phase10.py",
+      "original_path": "test_phase10.py",
+      "stored_path": "openclaw/workspace/test_phase10.py",
+      "compatibility_link": "test_phase10.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_phase10.py"
+    },
+    {
+      "name": "test_reporting.py",
+      "original_path": "test_reporting.py",
+      "stored_path": "openclaw/workspace/test_reporting.py",
+      "compatibility_link": "test_reporting.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_reporting.py"
+    },
+    {
+      "name": "test_runtime_integrations.py",
+      "original_path": "test_runtime_integrations.py",
+      "stored_path": "openclaw/workspace/test_runtime_integrations.py",
+      "compatibility_link": "test_runtime_integrations.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_runtime_integrations.py"
+    },
+    {
+      "name": "test_sara.py",
+      "original_path": "test_sara.py",
+      "stored_path": "openclaw/workspace/test_sara.py",
+      "compatibility_link": "test_sara.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_sara.py"
+    },
+    {
+      "name": "test_sara_analysis.py",
+      "original_path": "test_sara_analysis.py",
+      "stored_path": "openclaw/workspace/test_sara_analysis.py",
+      "compatibility_link": "test_sara_analysis.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_sara_analysis.py"
+    },
+    {
+      "name": "test_sara_coding.py",
+      "original_path": "test_sara_coding.py",
+      "stored_path": "openclaw/workspace/test_sara_coding.py",
+      "compatibility_link": "test_sara_coding.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_sara_coding.py"
+    },
+    {
+      "name": "test_sara_integration.py",
+      "original_path": "test_sara_integration.py",
+      "stored_path": "openclaw/workspace/test_sara_integration.py",
+      "compatibility_link": "test_sara_integration.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_sara_integration.py"
+    },
+    {
+      "name": "test_sara_os_facade.py",
+      "original_path": "test_sara_os_facade.py",
+      "stored_path": "openclaw/workspace/test_sara_os_facade.py",
+      "compatibility_link": "test_sara_os_facade.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_sara_os_facade.py"
+    },
+    {
+      "name": "test_scope_acceptance_criteria.py",
+      "original_path": "test_scope_acceptance_criteria.py",
+      "stored_path": "openclaw/workspace/test_scope_acceptance_criteria.py",
+      "compatibility_link": "test_scope_acceptance_criteria.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_scope_acceptance_criteria.py"
+    },
+    {
+      "name": "test_system_agent.py",
+      "original_path": "test_system_agent.py",
+      "stored_path": "openclaw/workspace/test_system_agent.py",
+      "compatibility_link": "test_system_agent.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_system_agent.py"
+    },
+    {
+      "name": "test_voice_wake_word.py",
+      "original_path": "test_voice_wake_word.py",
+      "stored_path": "openclaw/workspace/test_voice_wake_word.py",
+      "compatibility_link": "test_voice_wake_word.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/test_voice_wake_word.py"
+    },
+    {
+      "name": "tests",
+      "original_path": "tests",
+      "stored_path": "openclaw/workspace/tests",
+      "compatibility_link": "tests",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/tests"
+    },
+    {
+      "name": "TODO_FROM_ANALYSIS.md",
+      "original_path": "TODO_FROM_ANALYSIS.md",
+      "stored_path": "openclaw/workspace/TODO_FROM_ANALYSIS.md",
+      "compatibility_link": "TODO_FROM_ANALYSIS.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/TODO_FROM_ANALYSIS.md"
+    },
+    {
+      "name": "TODO_HARDENING.md",
+      "original_path": "TODO_HARDENING.md",
+      "stored_path": "openclaw/workspace/TODO_HARDENING.md",
+      "compatibility_link": "TODO_HARDENING.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/TODO_HARDENING.md"
+    },
+    {
+      "name": "tool_catalog.json",
+      "original_path": "tool_catalog.json",
+      "stored_path": "openclaw/workspace/tool_catalog.json",
+      "compatibility_link": "tool_catalog.json",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/tool_catalog.json"
+    },
+    {
+      "name": "tool_inventory.json",
+      "original_path": "tool_inventory.json",
+      "stored_path": "openclaw/workspace/tool_inventory.json",
+      "compatibility_link": "tool_inventory.json",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/tool_inventory.json"
+    },
+    {
+      "name": "ultimate_system_prompt.txt",
+      "original_path": "ultimate_system_prompt.txt",
+      "stored_path": "openclaw/workspace/ultimate_system_prompt.txt",
+      "compatibility_link": "ultimate_system_prompt.txt",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/ultimate_system_prompt.txt"
+    },
+    {
+      "name": "unified-manus.zip",
+      "original_path": "unified-manus.zip",
+      "stored_path": "openclaw/workspace/unified-manus.zip",
+      "compatibility_link": "unified-manus.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/unified-manus.zip"
+    },
+    {
+      "name": "unified_ai_checker_colab.ipynb",
+      "original_path": "unified_ai_checker_colab.ipynb",
+      "stored_path": "openclaw/workspace/unified_ai_checker_colab.ipynb",
+      "compatibility_link": "unified_ai_checker_colab.ipynb",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/unified_ai_checker_colab.ipynb"
+    },
+    {
+      "name": "USER_MANUAL.md",
+      "original_path": "USER_MANUAL.md",
+      "stored_path": "openclaw/workspace/USER_MANUAL.md",
+      "compatibility_link": "USER_MANUAL.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/USER_MANUAL.md"
+    },
+    {
+      "name": "verify_nmap_integration.py",
+      "original_path": "verify_nmap_integration.py",
+      "stored_path": "openclaw/workspace/verify_nmap_integration.py",
+      "compatibility_link": "verify_nmap_integration.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/verify_nmap_integration.py"
+    },
+    {
+      "name": "video-generator.zip",
+      "original_path": "video-generator.zip",
+      "stored_path": "openclaw/workspace/video-generator.zip",
+      "compatibility_link": "video-generator.zip",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/video-generator.zip"
+    },
+    {
+      "name": "voice-ai-redcode",
+      "original_path": "voice-ai-redcode",
+      "stored_path": "openclaw/workspace/voice-ai-redcode",
+      "compatibility_link": "voice-ai-redcode",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/voice-ai-redcode"
+    },
+    {
+      "name": "voice_assistant.log",
+      "original_path": "voice_assistant.log",
+      "stored_path": "openclaw/workspace/voice_assistant.log",
+      "compatibility_link": "voice_assistant.log",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/voice_assistant.log"
+    },
+    {
+      "name": "voice_assistant_integration.py",
+      "original_path": "voice_assistant_integration.py",
+      "stored_path": "openclaw/workspace/voice_assistant_integration.py",
+      "compatibility_link": "voice_assistant_integration.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/voice_assistant_integration.py"
+    },
+    {
+      "name": "web_scraper.py",
+      "original_path": "web_scraper.py",
+      "stored_path": "openclaw/workspace/web_scraper.py",
+      "compatibility_link": "web_scraper.py",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/web_scraper.py"
+    },
+    {
+      "name": "xhacker agent",
+      "original_path": "xhacker agent",
+      "stored_path": "openclaw/workspace/xhacker agent",
+      "compatibility_link": "xhacker agent",
+      "kind": "directory",
+      "compatibility_link_target": "openclaw/workspace/xhacker agent"
+    },
+    {
+      "name": "XHACKER_COMPLETE_ARCHITECTURE.md",
+      "original_path": "XHACKER_COMPLETE_ARCHITECTURE.md",
+      "stored_path": "openclaw/workspace/XHACKER_COMPLETE_ARCHITECTURE.md",
+      "compatibility_link": "XHACKER_COMPLETE_ARCHITECTURE.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/XHACKER_COMPLETE_ARCHITECTURE.md"
+    },
+    {
+      "name": "XHACKER_COMPLETE_DESCRIPTION.md",
+      "original_path": "XHACKER_COMPLETE_DESCRIPTION.md",
+      "stored_path": "openclaw/workspace/XHACKER_COMPLETE_DESCRIPTION.md",
+      "compatibility_link": "XHACKER_COMPLETE_DESCRIPTION.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/XHACKER_COMPLETE_DESCRIPTION.md"
+    },
+    {
+      "name": "XHACKER_PROGRESS_REPORT.md",
+      "original_path": "XHACKER_PROGRESS_REPORT.md",
+      "stored_path": "openclaw/workspace/XHACKER_PROGRESS_REPORT.md",
+      "compatibility_link": "XHACKER_PROGRESS_REPORT.md",
+      "kind": "file",
+      "compatibility_link_target": "openclaw/workspace/XHACKER_PROGRESS_REPORT.md"
+    }
+  ],
+  "counts": {
+    "moved_items": 199
+  },
+  "root_compatibility_links_removed": true,
+  "root_compatibility_links_removed_at": "2026-06-06T18:08:53.372557+00:00",
+  "root_compatibility_symlink_manifest": "openclaw/control/root_symlinks_removed.json",
+  "updated_at": "2026-06-06T18:18:41.591450+00:00",
+  "project_organization": {
+    "updated_at": "2026-06-06T18:18:41.591450+00:00",
+    "strategy": "metadata_first_no_runtime_moves",
+    "operator_guide": "openclaw/workspace/docs/organization/PROJECT_ORGANIZATION.md",
+    "control_manifest": "openclaw/control/project_organization.json",
+    "report": "openclaw/reports/project_organization_report.json",
+    "physical_moves_performed": false,
+    "root_contains_only_openclaw": true,
+    "runtime_allowed_items": 34,
+    "reference_only_items": 166
+  }
+}

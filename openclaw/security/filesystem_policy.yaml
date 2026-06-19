@@ -1,0 +1,49 @@
+policy_name: xhacker_filesystem_scope
+default: deny
+allowed_read_paths:
+  - ./openclaw/control
+  - ./openclaw/skills
+  - ./openclaw/security
+  - ./openclaw/imported_archives
+  - ./openclaw/reports
+  - ./openclaw/logs
+  - ./openclaw/runtime
+allowed_write_paths:
+  - ./openclaw/reports
+  - ./openclaw/logs
+  - ./openclaw/runtime
+  - ./openclaw/imported_archives
+blocked_paths:
+  - ~/.ssh
+  - ~/.gnupg
+  - ~/.config/google-chrome
+  - ~/.config/chromium
+  - ~/.mozilla
+  - ~/.aws
+  - ~/.azure
+  - ~/.docker
+  - ~/.kube
+  - ~/.git-credentials
+  - ~/.npmrc
+  - ~/.pypirc
+  - /root
+  - /etc/shadow
+  - /etc/sudoers
+  - /etc/sudoers.d
+secrets:
+  deny_env_files_by_default: true
+  allowed_templates:
+    - .env.example
+    - .env.sample
+    - .env.template
+    - .env.test.example
+runtime:
+  imported_archives_runtime_allowed: true
+  imported_archives_reference_only: true
+  manual_execution_required: true
+openclaw_custody:
+  managed_workspace_manifest: ./openclaw/managed_workspace.json
+  filesystem_scope: openclaw_control_only
+  physical_workspace_root: ./openclaw/workspace
+  mcp_excludes_physical_workspace: true
+  unmanaged_top_level_items_allowed: false

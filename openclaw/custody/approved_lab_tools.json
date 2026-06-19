@@ -1,0 +1,522 @@
+{
+  "approved_tools": [
+    {
+      "allowed_arg_patterns": [
+        "^--timeout=([1-9]|[1-5][0-9]|60)$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": true,
+      "capabilities": [
+        "defensive_header_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/http_headers_lab_scanner.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned lab-only HTTP security headers scanner for localhost, private IP, and CTF targets.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/foundations/http-headers-scanner",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.http_headers_lab_scanner"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--timeout=([1-9]|[1-5][0-9]|60)$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": true,
+      "aliases": [
+        "direct http headers",
+        "submodule http headers"
+      ],
+      "capabilities": [
+        "defensive_header_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "http_headers_scanner.py"
+      ],
+      "cwd": "Cybersecurity-Projects/PROJECTS/foundations/http-headers-scanner",
+      "description": "Reviewed direct submodule HTTP security headers scanner for localhost, private IP, and CTF targets.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_path": "Cybersecurity-Projects/PROJECTS/foundations/http-headers-scanner",
+      "source_repo": "Cybersecurity-Projects",
+      "source_type": "submodule",
+      "timeout_seconds": 20,
+      "tool_id": "cybersecurity-projects.http_headers_scanner"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "capabilities": [
+        "defensive_dockerfile_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/dockerfile_lab_audit.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only Dockerfile security audit for lab workspace files.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/intermediate/docker-security-audit",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.dockerfile_lab_audit"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "capabilities": [
+        "defensive_dependency_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/dependency_manifest_lab_scan.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only dependency manifest scanner for lab workspace files.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/intermediate/sbom-generator-vulnerability-matcher",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.dependency_manifest_lab_scan"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--timeout=([1-9]|[1-5][0-9]|60)$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": true,
+      "capabilities": [
+        "defensive_tls_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/tls_certificate_lab_monitor.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned lab-only TLS endpoint monitor for localhost, private IP, and CTF targets.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/SYNOPSES/intermediate/JA3.JA4.TLS.Fingerprinting.Tool.md",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.tls_certificate_lab_monitor"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "capabilities": [
+        "defensive_log_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/waf_log_lab_analyzer.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only WAF/access-log analyzer for lab workspace logs.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/advanced/haskell-reverse-proxy",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.waf_log_lab_analyzer"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--root=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "capabilities": [
+        "defensive_linux_hardening_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/linux_cis_snapshot_lab_audit.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only Linux hardening audit for lab rootfs snapshots inside the workspace.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/beginner/linux-cis-hardening-auditor",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.linux_cis_snapshot_lab_audit"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "capabilities": [
+        "defensive_asset_inventory",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/asset_inventory_lab_scan.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only asset inventory for lab workspace paths.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/advanced/bug-bounty-platform",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.asset_inventory_lab_scan"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "aliases": [
+        "dns sinkhole",
+        "dns sinkhole scan",
+        "sinkhole scan",
+        "dns blocklist"
+      ],
+      "capabilities": [
+        "defensive_dns_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/dns_sinkhole_lab_analyzer.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only DNS sinkhole configuration analyzer for lab workspace files.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/intermediate/dns-sinkhole",
+      "source_path": "Cybersecurity-Projects/SYNOPSES/beginner/DNS.Sinkhole.md",
+      "source_repo": "Cybersecurity-Projects",
+      "source_type": "openclaw_wrapper",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.dns_sinkhole_lab_analyzer"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "aliases": [
+        "firewall",
+        "firewall review",
+        "firewall rules",
+        "review firewall"
+      ],
+      "capabilities": [
+        "defensive_firewall_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/firewall_rule_lab_analyzer.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only firewall rule snapshot analyzer for lab workspace files.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/intermediate/firewall-rule-engine",
+      "source_path": "Cybersecurity-Projects/PROJECTS/beginner/firewall-rule-engine",
+      "source_repo": "Cybersecurity-Projects",
+      "source_type": "openclaw_wrapper",
+      "timeout_seconds": 20,
+      "tool_id": "openclaw.firewall_rule_lab_analyzer"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "aliases": [
+        "pcap",
+        "analyze pcap",
+        "packet capture",
+        "network capture"
+      ],
+      "capabilities": [
+        "defensive_network_traffic_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/network_pcap_lab_analyzer.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned bounded classic pcap metadata analyzer for lab workspace captures; payload extraction is disabled.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/intermediate/network-traffic-analyzer",
+      "source_path": "Cybersecurity-Projects/PROJECTS/beginner/network-traffic-analyzer",
+      "source_repo": "Cybersecurity-Projects",
+      "source_type": "openclaw_wrapper",
+      "timeout_seconds": 30,
+      "tool_id": "openclaw.network_pcap_lab_analyzer"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "aliases": [
+        "sbom",
+        "generate sbom",
+        "software bill of materials",
+        "make sbom"
+      ],
+      "capabilities": [
+        "defensive_sbom_generation",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/sbom_lab_generator.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned dependency-free SBOM generator for lab workspace manifests.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/intermediate/sbom-generator-vulnerability-matcher",
+      "source_path": "Cybersecurity-Projects/PROJECTS/intermediate/sbom-generator-vulnerability-matcher",
+      "source_repo": "Cybersecurity-Projects",
+      "source_type": "openclaw_wrapper",
+      "timeout_seconds": 30,
+      "tool_id": "openclaw.sbom_lab_generator"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "capabilities": [
+        "defensive_cloud_config_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/cloud_compliance_config_checker.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only cloud configuration exposure checker for lab IaC snapshots.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/advanced/cloud-security-compliance-dashboard",
+      "timeout_seconds": 30,
+      "tool_id": "openclaw.cloud_compliance_config_checker"
+    },
+    {
+      "allowed_arg_patterns": [
+        "^--path=[A-Za-z0-9_./-]{1,240}$"
+      ],
+      "allowed_scope": [
+        "local_lab",
+        "localhost",
+        "ctf"
+      ],
+      "append_target_arg": false,
+      "capabilities": [
+        "defensive_supply_chain_review",
+        "lab_validation"
+      ],
+      "command": [
+        "python3",
+        "openclaw/lab_tools/supply_chain_lab_analyzer.py"
+      ],
+      "cwd": ".",
+      "description": "OpenClaw-owned read-only supply-chain posture analyzer for lab workspace manifests.",
+      "execution_allowed": true,
+      "review": {
+        "code_review": true,
+        "dependency_review": true,
+        "license_review": true,
+        "safety_review": true,
+        "sandbox_test": true
+      },
+      "runner": "subprocess",
+      "source_candidate": "Cybersecurity-Projects/PROJECTS/advanced/supply-chain-security-analyzer",
+      "timeout_seconds": 30,
+      "tool_id": "openclaw.supply_chain_lab_analyzer"
+    }
+  ],
+  "generated_at": "2026-06-08T00:00:00+00:00",
+  "policy_values": {
+    "AUTHORIZED_SCOPE_REQUIRED": true,
+    "DEPENDENCY_INSTALL_REQUIRES_APPROVAL": true,
+    "LAB_EXECUTION_ALLOWED": true,
+    "MANUAL_REVIEW_BEFORE_RUNTIME": true,
+    "OWNED_ASSET_EXECUTION_ALLOWED": true,
+    "PUBLIC_TARGETS_ALLOWED": false,
+    "QUARANTINE_DANGEROUS_CONTENT": true,
+    "REFERENCE_ONLY_DEFAULT": true,
+    "RUNTIME_ALLOWLIST_UPDATE_ALLOWED": true
+  },
+  "schema": "approved_lab_tools.schema.json",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,36 @@
+tools:
+  headers_checker:
+    enabled: true
+    description: HTTP security headers checker placeholder.
+    input_schema:
+      domain: string
+
+  tls_checker:
+    enabled: true
+    description: TLS certificate checker placeholder.
+    input_schema:
+      domain: string
+
+  dependency_scanner:
+    enabled: true
+    description: Dependency scanner placeholder. Integrate pip-audit, npm audit, Trivy later.
+    input_schema:
+      path: string
+
+  code_reviewer:
+    enabled: true
+    description: Code review workflow placeholder. Integrate Semgrep/Bandit and LLM later.
+    input_schema:
+      path: string
+
+  log_analyzer:
+    enabled: true
+    description: Log analyzer placeholder. Implement parsing and LLM summary later.
+    input_schema:
+      file_path: string
+
+  report_generator:
+    enabled: true
+    description: Report generator placeholder. Implement Markdown/PDF generation later.
+    input_schema:
+      data: object

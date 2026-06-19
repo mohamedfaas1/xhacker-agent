@@ -1,0 +1,24 @@
+app:
+  name: Sara Cyber Voice Agent
+  version: 1.0.0
+  environment: development
+
+providers:
+  huggingface:
+    enabled: true
+    base_url: https://router.huggingface.co/v1
+
+  gemini:
+    enabled: true
+    default_model: gemini-3.5-flash
+
+external_guard:
+  enabled: false
+  mode: pass_through_by_default
+
+voice:
+  stt_provider: placeholder
+  tts_provider: placeholder
+
+logging:
+  audit_log_path: ./logs/audit.jsonl

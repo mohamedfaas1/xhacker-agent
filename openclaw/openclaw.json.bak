@@ -1,0 +1,212 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "gateway": {
+    "mode": "local",
+    "bind": "loopback",
+    "port": 18789,
+    "auth": {
+      "mode": "token",
+      "token": {
+        "source": "file",
+        "provider": "sara_gateway",
+        "id": "value"
+      },
+      "allowTailscale": false,
+      "rateLimit": {
+        "maxAttempts": 5,
+        "windowMs": 60000,
+        "lockoutMs": 300000,
+        "exemptLoopback": false
+      }
+    },
+    "tools": {
+      "allow": [
+        "sara.system_status",
+        "sara.safe_file_read",
+        "sara.report_generate",
+        "sara.threat_intel_lookup",
+        "sara.osint_passive_lookup"
+      ],
+      "deny": [
+        "raw_shell",
+        "unauthenticated_webhook_dispatch",
+        "direct_command_execution",
+        "credential_dumping",
+        "destructive_filesystem_write"
+      ]
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "remote": {
+      "token": {
+        "source": "env",
+        "provider": "default",
+        "id": "OPENCLAW_GATEWAY_TOKEN"
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "/home/lofy/Desktop/xhacker agent/openclaw",
+      "skills": [
+        "sara-core",
+        "sara-osint",
+        "sara-filesystem",
+        "sara-threat-intel",
+        "sara-reporting",
+        "sara-voice",
+        "sara-n8n"
+      ],
+      "sandbox": {
+        "mode": "non-main",
+        "workspaceAccess": "ro",
+        "scope": "session"
+      },
+      "skipBootstrap": true
+    },
+    "list": [
+      {
+        "id": "sara",
+        "default": true,
+        "name": "Sara",
+        "description": "OpenClaw-native defensive security assistant.",
+        "workspace": "./openclaw",
+        "agentDir": "./openclaw",
+        "skills": [
+          "sara-core",
+          "sara-osint",
+          "sara-filesystem",
+          "sara-threat-intel",
+          "sara-reporting",
+          "sara-voice",
+          "sara-n8n"
+        ],
+        "tools": {
+          "profile": "minimal",
+          "allow": [
+            "sara.system_status",
+            "sara.safe_file_read",
+            "sara.report_generate",
+            "sara.threat_intel_lookup",
+            "sara.osint_passive_lookup"
+          ],
+          "deny": [
+            "raw_shell",
+            "unauthenticated_webhook_dispatch",
+            "direct_command_execution",
+            "credential_dumping",
+            "destructive_filesystem_write"
+          ]
+        }
+      }
+    ]
+  },
+  "channels": {
+    "telegram": {
+      "enabled": false,
+      "dmPolicy": "pairing",
+      "groupPolicy": "disabled",
+      "allowFrom": [],
+      "groupAllowFrom": []
+    },
+    "discord": {
+      "enabled": false,
+      "dmPolicy": "pairing",
+      "groupPolicy": "disabled",
+      "allowFrom": []
+    },
+    "slack": {
+      "enabled": false,
+      "mode": "socket",
+      "webhookPath": "/slack/events",
+      "userTokenReadOnly": true,
+      "dmPolicy": "pairing",
+      "groupPolicy": "disabled",
+      "allowFrom": []
+    }
+  },
+  "skills": {
+    "load": {
+      "extraDirs": [
+        "./openclaw/skills"
+      ],
+      "watch": true,
+      "watchDebounceMs": 500
+    },
+    "limits": {
+      "maxCandidatesPerRoot": 100,
+      "maxSkillsLoadedPerSource": 20,
+      "maxSkillsInPrompt": 7,
+      "maxSkillsPromptChars": 40000,
+      "maxSkillFileBytes": 100000
+    }
+  },
+  "mcp": {
+    "servers": {
+      "sara-openclaw": {
+        "command": "python3",
+        "args": [
+          "-m",
+          "sara.adapters.openclaw_mcp_server"
+        ],
+        "cwd": "/home/lofy/Desktop/xhacker agent",
+        "env": {
+          "PYTHONPATH": ".",
+          "SARA_AUDIT_LOG": "sara_audit.jsonl"
+        }
+      }
+    }
+  },
+  "security": {
+    "audit": {
+      "suppressions": []
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "minimal",
+    "allow": [
+      "sara.system_status",
+      "sara.safe_file_read",
+      "sara.report_generate",
+      "sara.threat_intel_lookup",
+      "sara.osint_passive_lookup"
+    ],
+    "deny": [
+      "raw_shell",
+      "unauthenticated_webhook_dispatch",
+      "direct_command_execution",
+      "credential_dumping",
+      "destructive_filesystem_write"
+    ]
+  },
+  "wizard": {
+    "lastRunAt": "2026-05-21T17:27:21.745Z",
+    "lastRunVersion": "2026.5.19",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.5.19",
+    "lastTouchedAt": "2026-05-21T18:37:31.304Z"
+  },
+  "commands": {
+    "ownerAllowFrom": [
+      "local:lofy"
+    ]
+  },
+  "secrets": {
+    "providers": {
+      "sara_gateway": {
+        "source": "file",
+        "path": "/home/lofy/.openclaw/credentials/sara_gateway_token",
+        "mode": "singleValue",
+        "maxBytes": 4096
+      }
+    }
+  }
+}

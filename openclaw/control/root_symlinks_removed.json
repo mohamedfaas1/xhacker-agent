@@ -1,0 +1,1404 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-06-06T18:08:53.372557+00:00",
+  "workspace_root": "/home/lofy/Desktop/xhacker agent",
+  "openclaw_root": "/home/lofy/Desktop/xhacker agent/openclaw",
+  "action": "remove_root_compatibility_symlinks",
+  "content_deleted": false,
+  "symlink_entries_removed": 199,
+  "records": [
+    {
+      "name": ".agents",
+      "path": ".agents",
+      "link_target": "openclaw/workspace/.agents",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.agents",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".codex",
+      "path": ".codex",
+      "link_target": "openclaw/workspace/.codex",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.codex",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".dockerignore",
+      "path": ".dockerignore",
+      "link_target": "openclaw/workspace/.dockerignore",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.dockerignore",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".editorconfig",
+      "path": ".editorconfig",
+      "link_target": "openclaw/workspace/.editorconfig",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.editorconfig",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".env.example",
+      "path": ".env.example",
+      "link_target": "openclaw/workspace/.env.example",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.env.example",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".env.test.example",
+      "path": ".env.test.example",
+      "link_target": "openclaw/workspace/.env.test.example",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.env.test.example",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".git",
+      "path": ".git",
+      "link_target": "openclaw/workspace/.git",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.git",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".github",
+      "path": ".github",
+      "link_target": "openclaw/workspace/.github",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.github",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".gitignore",
+      "path": ".gitignore",
+      "link_target": "openclaw/workspace/.gitignore",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.gitignore",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".mcp",
+      "path": ".mcp",
+      "link_target": "openclaw/workspace/.mcp",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.mcp",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".pre-commit-config.yaml",
+      "path": ".pre-commit-config.yaml",
+      "link_target": "openclaw/workspace/.pre-commit-config.yaml",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.pre-commit-config.yaml",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".pytest_cache",
+      "path": ".pytest_cache",
+      "link_target": "openclaw/workspace/.pytest_cache",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.pytest_cache",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": ".venv",
+      "path": ".venv",
+      "link_target": "openclaw/workspace/.venv",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/.venv",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "__pycache__",
+      "path": "__pycache__",
+      "link_target": "openclaw/workspace/__pycache__",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/__pycache__",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Agent Prompt v1.2.txt",
+      "path": "Agent Prompt v1.2.txt",
+      "link_target": "openclaw/workspace/Agent Prompt v1.2.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Agent Prompt v1.2.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "agenticSeek-main.zip",
+      "path": "agenticSeek-main.zip",
+      "link_target": "openclaw/workspace/agenticSeek-main.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/agenticSeek-main.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ai",
+      "path": "ai",
+      "link_target": "openclaw/workspace/ai",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ai",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ai-manus-main.zip",
+      "path": "ai-manus-main.zip",
+      "link_target": "openclaw/workspace/ai-manus-main.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ai-manus-main.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ai_system_prompts(1).zip",
+      "path": "ai_system_prompts(1).zip",
+      "link_target": "openclaw/workspace/ai_system_prompts(1).zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ai_system_prompts(1).zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ai_system_prompts.zip",
+      "path": "ai_system_prompts.zip",
+      "link_target": "openclaw/workspace/ai_system_prompts.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ai_system_prompts.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "aiService.ts",
+      "path": "aiService.ts",
+      "link_target": "openclaw/workspace/aiService.ts",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/aiService.ts",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Anthropic-Leaked-Source-Code",
+      "path": "Anthropic-Leaked-Source-Code",
+      "link_target": "openclaw/workspace/Anthropic-Leaked-Source-Code",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Anthropic-Leaked-Source-Code",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "archive",
+      "path": "archive",
+      "link_target": "openclaw/workspace/archive",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/archive",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ARCHIVE_DOCUMENTATION.md",
+      "path": "ARCHIVE_DOCUMENTATION.md",
+      "link_target": "openclaw/workspace/ARCHIVE_DOCUMENTATION.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ARCHIVE_DOCUMENTATION.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ASUSSupportAgent_1.1.0.0.zip",
+      "path": "ASUSSupportAgent_1.1.0.0.zip",
+      "link_target": "openclaw/workspace/ASUSSupportAgent_1.1.0.0.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ASUSSupportAgent_1.1.0.0.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "authorized_scope.yaml",
+      "path": "authorized_scope.yaml",
+      "link_target": "openclaw/workspace/authorized_scope.yaml",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/authorized_scope.yaml",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "awesome-claude-code-postleak-insights",
+      "path": "awesome-claude-code-postleak-insights",
+      "link_target": "openclaw/workspace/awesome-claude-code-postleak-insights",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/awesome-claude-code-postleak-insights",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "backups",
+      "path": "backups",
+      "link_target": "openclaw/workspace/backups",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/backups",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "buf.yaml",
+      "path": "buf.yaml",
+      "link_target": "openclaw/workspace/buf.yaml",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/buf.yaml",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "claude-code",
+      "path": "claude-code",
+      "link_target": "openclaw/workspace/claude-code",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/claude-code",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "claude-code-source-code-leak-main.zip",
+      "path": "claude-code-source-code-leak-main.zip",
+      "link_target": "openclaw/workspace/claude-code-source-code-leak-main.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/claude-code-source-code-leak-main.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "claude-code-sourcemap",
+      "path": "claude-code-sourcemap",
+      "link_target": "openclaw/workspace/claude-code-sourcemap",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/claude-code-sourcemap",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "claude-leaked-files",
+      "path": "claude-leaked-files",
+      "link_target": "openclaw/workspace/claude-leaked-files",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/claude-leaked-files",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "claude-source-leaked",
+      "path": "claude-source-leaked",
+      "link_target": "openclaw/workspace/claude-source-leaked",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/claude-source-leaked",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "claudecode",
+      "path": "claudecode",
+      "link_target": "openclaw/workspace/claudecode",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/claudecode",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "COMPLETE_PROJECT_MAP.md",
+      "path": "COMPLETE_PROJECT_MAP.md",
+      "link_target": "openclaw/workspace/COMPLETE_PROJECT_MAP.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/COMPLETE_PROJECT_MAP.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "COMPLETION_REPORT.md",
+      "path": "COMPLETION_REPORT.md",
+      "link_target": "openclaw/workspace/COMPLETION_REPORT.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/COMPLETION_REPORT.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "comprehensive_security_prompt.py",
+      "path": "comprehensive_security_prompt.py",
+      "link_target": "openclaw/workspace/comprehensive_security_prompt.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/comprehensive_security_prompt.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "conductor-orchestrator-superpowers-master.zip",
+      "path": "conductor-orchestrator-superpowers-master.zip",
+      "link_target": "openclaw/workspace/conductor-orchestrator-superpowers-master.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/conductor-orchestrator-superpowers-master.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "conftest.py",
+      "path": "conftest.py",
+      "link_target": "openclaw/workspace/conftest.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/conftest.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Content Missing or Unclear",
+      "path": "Content Missing or Unclear",
+      "link_target": "openclaw/workspace/Content Missing or Unclear",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Content Missing or Unclear",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Content Missing or Unclear.zip",
+      "path": "Content Missing or Unclear.zip",
+      "link_target": "openclaw/workspace/Content Missing or Unclear.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Content Missing or Unclear.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "copy-fail-CVE-2026-31431",
+      "path": "copy-fail-CVE-2026-31431",
+      "link_target": "openclaw/workspace/copy-fail-CVE-2026-31431",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/copy-fail-CVE-2026-31431",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "CURRENT_STATUS.md",
+      "path": "CURRENT_STATUS.md",
+      "link_target": "openclaw/workspace/CURRENT_STATUS.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/CURRENT_STATUS.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Cursor-2.6.22-x86_64.AppImage",
+      "path": "Cursor-2.6.22-x86_64.AppImage",
+      "link_target": "openclaw/workspace/Cursor-2.6.22-x86_64.AppImage",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Cursor-2.6.22-x86_64.AppImage",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "cve-2026-31431",
+      "path": "cve-2026-31431",
+      "link_target": "openclaw/workspace/cve-2026-31431",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/cve-2026-31431",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "db.ts",
+      "path": "db.ts",
+      "link_target": "openclaw/workspace/db.ts",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/db.ts",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "deploy.sh",
+      "path": "deploy.sh",
+      "link_target": "openclaw/workspace/deploy.sh",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/deploy.sh",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "DETAILED_FILE_INVENTORY.md",
+      "path": "DETAILED_FILE_INVENTORY.md",
+      "link_target": "openclaw/workspace/DETAILED_FILE_INVENTORY.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/DETAILED_FILE_INVENTORY.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "development",
+      "path": "development",
+      "link_target": "openclaw/workspace/development",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/development",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "docker",
+      "path": "docker",
+      "link_target": "openclaw/workspace/docker",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/docker",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "docker-compose.production.yml",
+      "path": "docker-compose.production.yml",
+      "link_target": "openclaw/workspace/docker-compose.production.yml",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/docker-compose.production.yml",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Dockerfile.production",
+      "path": "Dockerfile.production",
+      "link_target": "openclaw/workspace/Dockerfile.production",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Dockerfile.production",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "docs",
+      "path": "docs",
+      "link_target": "openclaw/workspace/docs",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/docs",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "env.ts",
+      "path": "env.ts",
+      "link_target": "openclaw/workspace/env.ts",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/env.ts",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Exploit.DB",
+      "path": "Exploit.DB",
+      "link_target": "openclaw/workspace/Exploit.DB",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Exploit.DB",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "path": "EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "link_target": "openclaw/workspace/EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/EXTREME_DETAILED_CODE_DOCUMENTATION.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "files.zip",
+      "path": "files.zip",
+      "link_target": "openclaw/workspace/files.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/files.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "FINAL_INTEGRATION_SUMMARY.md",
+      "path": "FINAL_INTEGRATION_SUMMARY.md",
+      "link_target": "openclaw/workspace/FINAL_INTEGRATION_SUMMARY.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/FINAL_INTEGRATION_SUMMARY.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "finetune.py",
+      "path": "finetune.py",
+      "link_target": "openclaw/workspace/finetune.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/finetune.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "frameworks",
+      "path": "frameworks",
+      "link_target": "openclaw/workspace/frameworks",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/frameworks",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "path": "Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "link_target": "openclaw/workspace/Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "HARDENING_EXECUTION_REPORT.md",
+      "path": "HARDENING_EXECUTION_REPORT.md",
+      "link_target": "openclaw/workspace/HARDENING_EXECUTION_REPORT.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/HARDENING_EXECUTION_REPORT.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "hexstrike-ai-master.zip",
+      "path": "hexstrike-ai-master.zip",
+      "link_target": "openclaw/workspace/hexstrike-ai-master.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/hexstrike-ai-master.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "HMS-DELIVERY.md",
+      "path": "HMS-DELIVERY.md",
+      "link_target": "openclaw/workspace/HMS-DELIVERY.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/HMS-DELIVERY.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "path": "IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "link_target": "openclaw/workspace/IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "infer.py",
+      "path": "infer.py",
+      "link_target": "openclaw/workspace/infer.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/infer.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "INSTALL_PHASES_7_8_9.md",
+      "path": "INSTALL_PHASES_7_8_9.md",
+      "link_target": "openclaw/workspace/INSTALL_PHASES_7_8_9.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/INSTALL_PHASES_7_8_9.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "INTEGRATION_SUCCESS.md",
+      "path": "INTEGRATION_SUCCESS.md",
+      "link_target": "openclaw/workspace/INTEGRATION_SUCCESS.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/INTEGRATION_SUCCESS.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "intel-leak-checker",
+      "path": "intel-leak-checker",
+      "link_target": "openclaw/workspace/intel-leak-checker",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/intel-leak-checker",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Kimi_Agent_WORM-AI Activation Directive.zip",
+      "path": "Kimi_Agent_WORM-AI Activation Directive.zip",
+      "link_target": "openclaw/workspace/Kimi_Agent_WORM-AI Activation Directive.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Kimi_Agent_WORM-AI Activation Directive.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Kimi_Agent_أرشيفات استخراج آمن",
+      "path": "Kimi_Agent_أرشيفات استخراج آمن",
+      "link_target": "openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "path": "Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "link_target": "openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Kimi_Agent_أرشيفات استخراج آمن.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "LICENSE",
+      "path": "LICENSE",
+      "link_target": "openclaw/workspace/LICENSE",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/LICENSE",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "logs",
+      "path": "logs",
+      "link_target": "openclaw/workspace/logs",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/logs",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "main.py",
+      "path": "main.py",
+      "link_target": "openclaw/workspace/main.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/main.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "merge_config.yaml",
+      "path": "merge_config.yaml",
+      "link_target": "openclaw/workspace/merge_config.yaml",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/merge_config.yaml",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "model_inventory.json",
+      "path": "model_inventory.json",
+      "link_target": "openclaw/workspace/model_inventory.json",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/model_inventory.json",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "models",
+      "path": "models",
+      "link_target": "openclaw/workspace/models",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/models",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ms-python.python-2026.2.0.vsix",
+      "path": "ms-python.python-2026.2.0.vsix",
+      "link_target": "openclaw/workspace/ms-python.python-2026.2.0.vsix",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ms-python.python-2026.2.0.vsix",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "New Folder",
+      "path": "New Folder",
+      "link_target": "openclaw/workspace/New Folder",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/New Folder",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "open-claude-code",
+      "path": "open-claude-code",
+      "link_target": "openclaw/workspace/open-claude-code",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/open-claude-code",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "open-gpu-kernel-modules",
+      "path": "open-gpu-kernel-modules",
+      "link_target": "openclaw/workspace/open-gpu-kernel-modules",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/open-gpu-kernel-modules",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "path": "opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "link_target": "openclaw/workspace/opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "opencode-desktop-linux-amd64(1).deb",
+      "path": "opencode-desktop-linux-amd64(1).deb",
+      "link_target": "openclaw/workspace/opencode-desktop-linux-amd64(1).deb",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/opencode-desktop-linux-amd64(1).deb",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "OpenDevin.OpenDevin-main.zip",
+      "path": "OpenDevin.OpenDevin-main.zip",
+      "link_target": "openclaw/workspace/OpenDevin.OpenDevin-main.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/OpenDevin.OpenDevin-main.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "OpenHands",
+      "path": "OpenHands",
+      "link_target": "openclaw/workspace/OpenHands",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/OpenHands",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "OpenManus-main.zip",
+      "path": "OpenManus-main.zip",
+      "link_target": "openclaw/workspace/OpenManus-main.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/OpenManus-main.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "password_checker.py",
+      "path": "password_checker.py",
+      "link_target": "openclaw/workspace/password_checker.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/password_checker.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PHASE10_SUMMARY.txt",
+      "path": "PHASE10_SUMMARY.txt",
+      "link_target": "openclaw/workspace/PHASE10_SUMMARY.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PHASE10_SUMMARY.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PHASE3_DONE.txt",
+      "path": "PHASE3_DONE.txt",
+      "link_target": "openclaw/workspace/PHASE3_DONE.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PHASE3_DONE.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PHASE5_SUMMARY.txt",
+      "path": "PHASE5_SUMMARY.txt",
+      "link_target": "openclaw/workspace/PHASE5_SUMMARY.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PHASE5_SUMMARY.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PHASE6_DONE.txt",
+      "path": "PHASE6_DONE.txt",
+      "link_target": "openclaw/workspace/PHASE6_DONE.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PHASE6_DONE.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PHASE6_SUMMARY.txt",
+      "path": "PHASE6_SUMMARY.txt",
+      "link_target": "openclaw/workspace/PHASE6_SUMMARY.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PHASE6_SUMMARY.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PHASE7_8_9_SUMMARY.txt",
+      "path": "PHASE7_8_9_SUMMARY.txt",
+      "link_target": "openclaw/workspace/PHASE7_8_9_SUMMARY.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PHASE7_8_9_SUMMARY.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PHASES_7_8_9_DONE.txt",
+      "path": "PHASES_7_8_9_DONE.txt",
+      "link_target": "openclaw/workspace/PHASES_7_8_9_DONE.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PHASES_7_8_9_DONE.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "port_scanner.py",
+      "path": "port_scanner.py",
+      "link_target": "openclaw/workspace/port_scanner.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/port_scanner.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "port_scanner.sh",
+      "path": "port_scanner.sh",
+      "link_target": "openclaw/workspace/port_scanner.sh",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/port_scanner.sh",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PowerTrader-AI-Binance-Version-main.zip",
+      "path": "PowerTrader-AI-Binance-Version-main.zip",
+      "link_target": "openclaw/workspace/PowerTrader-AI-Binance-Version-main.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PowerTrader-AI-Binance-Version-main.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PROJECT_ANALYSIS_REPORT.md",
+      "path": "PROJECT_ANALYSIS_REPORT.md",
+      "link_target": "openclaw/workspace/PROJECT_ANALYSIS_REPORT.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PROJECT_ANALYSIS_REPORT.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PROJECT_INDEX.md",
+      "path": "PROJECT_INDEX.md",
+      "link_target": "openclaw/workspace/PROJECT_INDEX.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PROJECT_INDEX.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PROJECT_STATUS.md",
+      "path": "PROJECT_STATUS.md",
+      "link_target": "openclaw/workspace/PROJECT_STATUS.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PROJECT_STATUS.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PROJECT_STRUCTURE.md",
+      "path": "PROJECT_STRUCTURE.md",
+      "link_target": "openclaw/workspace/PROJECT_STRUCTURE.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PROJECT_STRUCTURE.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "PROJECT_SUMMARY.md",
+      "path": "PROJECT_SUMMARY.md",
+      "link_target": "openclaw/workspace/PROJECT_SUMMARY.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/PROJECT_SUMMARY.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "Prompt.txt",
+      "path": "Prompt.txt",
+      "link_target": "openclaw/workspace/Prompt.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/Prompt.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "pytest.ini",
+      "path": "pytest.ini",
+      "link_target": "openclaw/workspace/pytest.ini",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/pytest.ini",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "qoder_amd64.deb",
+      "path": "qoder_amd64.deb",
+      "link_target": "openclaw/workspace/qoder_amd64.deb",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/qoder_amd64.deb",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "quarantine",
+      "path": "quarantine",
+      "link_target": "openclaw/workspace/quarantine",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/quarantine",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "QUICK_REFERENCE.md",
+      "path": "QUICK_REFERENCE.md",
+      "link_target": "openclaw/workspace/QUICK_REFERENCE.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/QUICK_REFERENCE.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "QUICK_START_GUIDE.md",
+      "path": "QUICK_START_GUIDE.md",
+      "link_target": "openclaw/workspace/QUICK_START_GUIDE.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/QUICK_START_GUIDE.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "README.md",
+      "path": "README.md",
+      "link_target": "openclaw/workspace/README.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/README.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "README_old.md",
+      "path": "README_old.md",
+      "link_target": "openclaw/workspace/README_old.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/README_old.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "README_PHASES_7_8_9.md",
+      "path": "README_PHASES_7_8_9.md",
+      "link_target": "openclaw/workspace/README_PHASES_7_8_9.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/README_PHASES_7_8_9.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "redcode-red-team(1).zip",
+      "path": "redcode-red-team(1).zip",
+      "link_target": "openclaw/workspace/redcode-red-team(1).zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/redcode-red-team(1).zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "redcode-red-team(2).zip",
+      "path": "redcode-red-team(2).zip",
+      "link_target": "openclaw/workspace/redcode-red-team(2).zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/redcode-red-team(2).zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "redcode-red-team.zip",
+      "path": "redcode-red-team.zip",
+      "link_target": "openclaw/workspace/redcode-red-team.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/redcode-red-team.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "redcode-repo",
+      "path": "redcode-repo",
+      "link_target": "openclaw/workspace/redcode-repo",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/redcode-repo",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "REFACTORING_PLAN.md",
+      "path": "REFACTORING_PLAN.md",
+      "link_target": "openclaw/workspace/REFACTORING_PLAN.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/REFACTORING_PLAN.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "references",
+      "path": "references",
+      "link_target": "openclaw/workspace/references",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/references",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "reports",
+      "path": "reports",
+      "link_target": "openclaw/workspace/reports",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/reports",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "requirements",
+      "path": "requirements",
+      "link_target": "openclaw/workspace/requirements",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/requirements",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "requirements-unified.txt",
+      "path": "requirements-unified.txt",
+      "link_target": "openclaw/workspace/requirements-unified.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/requirements-unified.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "requirements.txt",
+      "path": "requirements.txt",
+      "link_target": "openclaw/workspace/requirements.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/requirements.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "requirements_core.txt",
+      "path": "requirements_core.txt",
+      "link_target": "openclaw/workspace/requirements_core.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/requirements_core.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "requirements_minimal.txt",
+      "path": "requirements_minimal.txt",
+      "link_target": "openclaw/workspace/requirements_minimal.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/requirements_minimal.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "RISKS_AND_FIXES.md",
+      "path": "RISKS_AND_FIXES.md",
+      "link_target": "openclaw/workspace/RISKS_AND_FIXES.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/RISKS_AND_FIXES.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "routers.ts",
+      "path": "routers.ts",
+      "link_target": "openclaw/workspace/routers.ts",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/routers.ts",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "run_all_tests.sh",
+      "path": "run_all_tests.sh",
+      "link_target": "openclaw/workspace/run_all_tests.sh",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/run_all_tests.sh",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "RUN_GUIDE.md",
+      "path": "RUN_GUIDE.md",
+      "link_target": "openclaw/workspace/RUN_GUIDE.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/RUN_GUIDE.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "RUN_SARA.md",
+      "path": "RUN_SARA.md",
+      "link_target": "openclaw/workspace/RUN_SARA.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/RUN_SARA.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "RUNBOOK.md",
+      "path": "RUNBOOK.md",
+      "link_target": "openclaw/workspace/RUNBOOK.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/RUNBOOK.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "runtime",
+      "path": "runtime",
+      "link_target": "openclaw/workspace/runtime",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/runtime",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "RUNTIME_BOUNDARIES.md",
+      "path": "RUNTIME_BOUNDARIES.md",
+      "link_target": "openclaw/workspace/RUNTIME_BOUNDARIES.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/RUNTIME_BOUNDARIES.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "SAFE_MODE.md",
+      "path": "SAFE_MODE.md",
+      "link_target": "openclaw/workspace/SAFE_MODE.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/SAFE_MODE.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "sara",
+      "path": "sara",
+      "link_target": "openclaw/workspace/sara",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/sara",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "sara-xhacker.service.example",
+      "path": "sara-xhacker.service.example",
+      "link_target": "openclaw/workspace/sara-xhacker.service.example",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/sara-xhacker.service.example",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "SARA_ANALYSIS.md",
+      "path": "SARA_ANALYSIS.md",
+      "link_target": "openclaw/workspace/SARA_ANALYSIS.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/SARA_ANALYSIS.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "sara_cli.py",
+      "path": "sara_cli.py",
+      "link_target": "openclaw/workspace/sara_cli.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/sara_cli.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "SARA_FINAL.md",
+      "path": "SARA_FINAL.md",
+      "link_target": "openclaw/workspace/SARA_FINAL.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/SARA_FINAL.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "sara_ollama_cli.py",
+      "path": "sara_ollama_cli.py",
+      "link_target": "openclaw/workspace/sara_ollama_cli.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/sara_ollama_cli.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "SARA_SYSTEM_PROMPT.md",
+      "path": "SARA_SYSTEM_PROMPT.md",
+      "link_target": "openclaw/workspace/SARA_SYSTEM_PROMPT.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/SARA_SYSTEM_PROMPT.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "schema.ts",
+      "path": "schema.ts",
+      "link_target": "openclaw/workspace/schema.ts",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/schema.ts",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "scripts",
+      "path": "scripts",
+      "link_target": "openclaw/workspace/scripts",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/scripts",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "SECRETS_REVIEW.md",
+      "path": "SECRETS_REVIEW.md",
+      "link_target": "openclaw/workspace/SECRETS_REVIEW.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/SECRETS_REVIEW.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "security",
+      "path": "security",
+      "link_target": "openclaw/workspace/security",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/security",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "security_voice_assistant_system.py",
+      "path": "security_voice_assistant_system.py",
+      "link_target": "openclaw/workspace/security_voice_assistant_system.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/security_voice_assistant_system.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "services",
+      "path": "services",
+      "link_target": "openclaw/workspace/services",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/services",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "setup.sh",
+      "path": "setup.sh",
+      "link_target": "openclaw/workspace/setup.sh",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/setup.sh",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "setup_phases_7_8_9.sh",
+      "path": "setup_phases_7_8_9.sh",
+      "link_target": "openclaw/workspace/setup_phases_7_8_9.sh",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/setup_phases_7_8_9.sh",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "setup_redcode.sh",
+      "path": "setup_redcode.sh",
+      "link_target": "openclaw/workspace/setup_redcode.sh",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/setup_redcode.sh",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "similarweb-analytics.zip",
+      "path": "similarweb-analytics.zip",
+      "link_target": "openclaw/workspace/similarweb-analytics.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/similarweb-analytics.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "skill-creator.zip",
+      "path": "skill-creator.zip",
+      "link_target": "openclaw/workspace/skill-creator.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/skill-creator.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "START_HERE.md",
+      "path": "START_HERE.md",
+      "link_target": "openclaw/workspace/START_HERE.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/START_HERE.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "start_sara.py",
+      "path": "start_sara.py",
+      "link_target": "openclaw/workspace/start_sara.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/start_sara.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "start_sara.sh",
+      "path": "start_sara.sh",
+      "link_target": "openclaw/workspace/start_sara.sh",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/start_sara.sh",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "START_SARA_README.md",
+      "path": "START_SARA_README.md",
+      "link_target": "openclaw/workspace/START_SARA_README.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/START_SARA_README.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "subdomain_enum.py",
+      "path": "subdomain_enum.py",
+      "link_target": "openclaw/workspace/subdomain_enum.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/subdomain_enum.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "SYSTEM_DIAGRAM.md",
+      "path": "SYSTEM_DIAGRAM.md",
+      "link_target": "openclaw/workspace/SYSTEM_DIAGRAM.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/SYSTEM_DIAGRAM.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "path": "TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "link_target": "openclaw/workspace/TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/TASK_32.1_IMPLEMENTATION_SUMMARY.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "path": "TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "link_target": "openclaw/workspace/TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/TASK_5_IMPLEMENTATION_SUMMARY.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_analysis_agent.py",
+      "path": "test_analysis_agent.py",
+      "link_target": "openclaw/workspace/test_analysis_agent.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_analysis_agent.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_code_review.py",
+      "path": "test_code_review.py",
+      "link_target": "openclaw/workspace/test_code_review.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_code_review.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_coding_agent.py",
+      "path": "test_coding_agent.py",
+      "link_target": "openclaw/workspace/test_coding_agent.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_coding_agent.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_confirmation_ux.py",
+      "path": "test_confirmation_ux.py",
+      "link_target": "openclaw/workspace/test_confirmation_ux.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_confirmation_ux.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_governance_scope.py",
+      "path": "test_governance_scope.py",
+      "link_target": "openclaw/workspace/test_governance_scope.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_governance_scope.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_live_authorized_tooling.py",
+      "path": "test_live_authorized_tooling.py",
+      "link_target": "openclaw/workspace/test_live_authorized_tooling.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_live_authorized_tooling.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_llm_backend.py",
+      "path": "test_llm_backend.py",
+      "link_target": "openclaw/workspace/test_llm_backend.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_llm_backend.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_memory",
+      "path": "test_memory",
+      "link_target": "openclaw/workspace/test_memory",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_memory",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_memory_system.py",
+      "path": "test_memory_system.py",
+      "link_target": "openclaw/workspace/test_memory_system.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_memory_system.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_phase10.py",
+      "path": "test_phase10.py",
+      "link_target": "openclaw/workspace/test_phase10.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_phase10.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_reporting.py",
+      "path": "test_reporting.py",
+      "link_target": "openclaw/workspace/test_reporting.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_reporting.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_runtime_integrations.py",
+      "path": "test_runtime_integrations.py",
+      "link_target": "openclaw/workspace/test_runtime_integrations.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_runtime_integrations.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_sara.py",
+      "path": "test_sara.py",
+      "link_target": "openclaw/workspace/test_sara.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_sara.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_sara_analysis.py",
+      "path": "test_sara_analysis.py",
+      "link_target": "openclaw/workspace/test_sara_analysis.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_sara_analysis.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_sara_coding.py",
+      "path": "test_sara_coding.py",
+      "link_target": "openclaw/workspace/test_sara_coding.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_sara_coding.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_sara_integration.py",
+      "path": "test_sara_integration.py",
+      "link_target": "openclaw/workspace/test_sara_integration.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_sara_integration.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_sara_os_facade.py",
+      "path": "test_sara_os_facade.py",
+      "link_target": "openclaw/workspace/test_sara_os_facade.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_sara_os_facade.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_scope_acceptance_criteria.py",
+      "path": "test_scope_acceptance_criteria.py",
+      "link_target": "openclaw/workspace/test_scope_acceptance_criteria.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_scope_acceptance_criteria.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_system_agent.py",
+      "path": "test_system_agent.py",
+      "link_target": "openclaw/workspace/test_system_agent.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_system_agent.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "test_voice_wake_word.py",
+      "path": "test_voice_wake_word.py",
+      "link_target": "openclaw/workspace/test_voice_wake_word.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/test_voice_wake_word.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "tests",
+      "path": "tests",
+      "link_target": "openclaw/workspace/tests",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/tests",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "TODO_FROM_ANALYSIS.md",
+      "path": "TODO_FROM_ANALYSIS.md",
+      "link_target": "openclaw/workspace/TODO_FROM_ANALYSIS.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/TODO_FROM_ANALYSIS.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "TODO_HARDENING.md",
+      "path": "TODO_HARDENING.md",
+      "link_target": "openclaw/workspace/TODO_HARDENING.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/TODO_HARDENING.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "tool_catalog.json",
+      "path": "tool_catalog.json",
+      "link_target": "openclaw/workspace/tool_catalog.json",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/tool_catalog.json",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "tool_inventory.json",
+      "path": "tool_inventory.json",
+      "link_target": "openclaw/workspace/tool_inventory.json",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/tool_inventory.json",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "ultimate_system_prompt.txt",
+      "path": "ultimate_system_prompt.txt",
+      "link_target": "openclaw/workspace/ultimate_system_prompt.txt",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/ultimate_system_prompt.txt",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "unified-manus.zip",
+      "path": "unified-manus.zip",
+      "link_target": "openclaw/workspace/unified-manus.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/unified-manus.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "unified_ai_checker_colab.ipynb",
+      "path": "unified_ai_checker_colab.ipynb",
+      "link_target": "openclaw/workspace/unified_ai_checker_colab.ipynb",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/unified_ai_checker_colab.ipynb",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "USER_MANUAL.md",
+      "path": "USER_MANUAL.md",
+      "link_target": "openclaw/workspace/USER_MANUAL.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/USER_MANUAL.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "verify_nmap_integration.py",
+      "path": "verify_nmap_integration.py",
+      "link_target": "openclaw/workspace/verify_nmap_integration.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/verify_nmap_integration.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "video-generator.zip",
+      "path": "video-generator.zip",
+      "link_target": "openclaw/workspace/video-generator.zip",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/video-generator.zip",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "voice-ai-redcode",
+      "path": "voice-ai-redcode",
+      "link_target": "openclaw/workspace/voice-ai-redcode",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/voice-ai-redcode",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "voice_assistant.log",
+      "path": "voice_assistant.log",
+      "link_target": "openclaw/workspace/voice_assistant.log",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/voice_assistant.log",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "voice_assistant_integration.py",
+      "path": "voice_assistant_integration.py",
+      "link_target": "openclaw/workspace/voice_assistant_integration.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/voice_assistant_integration.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "web_scraper.py",
+      "path": "web_scraper.py",
+      "link_target": "openclaw/workspace/web_scraper.py",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/web_scraper.py",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "xhacker agent",
+      "path": "xhacker agent",
+      "link_target": "openclaw/workspace/xhacker agent",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/xhacker agent",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "XHACKER_COMPLETE_ARCHITECTURE.md",
+      "path": "XHACKER_COMPLETE_ARCHITECTURE.md",
+      "link_target": "openclaw/workspace/XHACKER_COMPLETE_ARCHITECTURE.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/XHACKER_COMPLETE_ARCHITECTURE.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "XHACKER_COMPLETE_DESCRIPTION.md",
+      "path": "XHACKER_COMPLETE_DESCRIPTION.md",
+      "link_target": "openclaw/workspace/XHACKER_COMPLETE_DESCRIPTION.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/XHACKER_COMPLETE_DESCRIPTION.md",
+      "target_inside_openclaw_workspace": true
+    },
+    {
+      "name": "XHACKER_PROGRESS_REPORT.md",
+      "path": "XHACKER_PROGRESS_REPORT.md",
+      "link_target": "openclaw/workspace/XHACKER_PROGRESS_REPORT.md",
+      "resolved_target": "/home/lofy/Desktop/xhacker agent/openclaw/workspace/XHACKER_PROGRESS_REPORT.md",
+      "target_inside_openclaw_workspace": true
+    }
+  ]
+}

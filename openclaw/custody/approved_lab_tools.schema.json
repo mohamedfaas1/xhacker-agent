@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenClaw approved lab tools",
+  "type": "object",
+  "required": [
+    "approved_tools"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "policy_values": {
+      "type": "object"
+    },
+    "approved_tools": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tool_id",
+          "runner",
+          "command",
+          "cwd",
+          "execution_allowed",
+          "allowed_scope",
+          "allowed_arg_patterns",
+          "capabilities",
+          "review"
+        ],
+        "properties": {
+          "tool_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "runner": {
+            "enum": [
+              "metadata_only",
+              "subprocess"
+            ]
+          },
+          "command": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "cwd": {
+            "type": "string"
+          },
+          "execution_allowed": {
+            "type": "boolean"
+          },
+          "allowed_scope": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "local_lab",
+                "localhost",
+                "ctf"
+              ]
+            }
+          },
+          "allowed_arg_patterns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_type": {
+            "enum": [
+              "openclaw_wrapper",
+              "submodule"
+            ]
+          },
+          "source_repo": {
+            "type": "string"
+          },
+          "source_path": {
+            "type": "string"
+          },
+          "review": {
+            "type": "object",
+            "required": [
+              "code_review",
+              "dependency_review",
+              "license_review",
+              "safety_review",
+              "sandbox_test"
+            ],
+            "properties": {
+              "code_review": {
+                "type": "boolean"
+              },
+              "dependency_review": {
+                "type": "boolean"
+              },
+              "license_review": {
+                "type": "boolean"
+              },
+              "safety_review": {
+                "type": "boolean"
+              },
+              "sandbox_test": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

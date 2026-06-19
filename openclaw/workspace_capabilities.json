@@ -1,0 +1,1432 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-06-06T18:18:41.591450+00:00",
+  "workspace_root": "/home/lofy/Desktop/xhacker agent",
+  "openclaw_root": "/home/lofy/Desktop/xhacker agent/openclaw",
+  "policy": "All project content is physically stored under openclaw/workspace; the outer root contains only openclaw; root compatibility symlinks were removed; MCP filesystem access exposes OpenClaw control roots only and excludes openclaw/workspace.",
+  "hard_denials": [
+    "no_runtime_promotion_without_manual_review",
+    "no_dependency_install_from_reference_projects",
+    "no_startup_path_service_mutation",
+    "no_imported_code_execution",
+    "no_raw_shell_or_direct_command_execution"
+  ],
+  "totals": {
+    "files": 643069,
+    "bytes": 55705956367
+  },
+  "top_level_capabilities": {
+    ".codex": {
+      "files": 6,
+      "bytes": 39174364,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".dockerignore": {
+      "files": 1,
+      "bytes": 847,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".editorconfig": {
+      "files": 1,
+      "bytes": 486,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".env.example": {
+      "files": 1,
+      "bytes": 302,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".gitignore": {
+      "files": 1,
+      "bytes": 656,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".mcp": {
+      "files": 2,
+      "bytes": 2816,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".pre-commit-config.yaml": {
+      "files": 1,
+      "bytes": 1886,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".pytest_cache": {
+      "files": 5,
+      "bytes": 214192,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    ".venv": {
+      "files": 52270,
+      "bytes": 6152079925,
+      "domain": "local_environment_cache",
+      "adoption_mode": "ignored_runtime_cache"
+    },
+    "__pycache__": {
+      "files": 58,
+      "bytes": 895082,
+      "domain": "python_cache",
+      "adoption_mode": "ignored_runtime_cache"
+    },
+    "Agent Prompt v1.2.txt": {
+      "files": 1,
+      "bytes": 9438,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "agenticSeek-main.zip": {
+      "files": 1,
+      "bytes": 8560026,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "ai": {
+      "files": 1555,
+      "bytes": 199120785,
+      "domain": "ai_workflow_reference",
+      "adoption_mode": "reference_only"
+    },
+    "ai-manus-main.zip": {
+      "files": 1,
+      "bytes": 435656,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "ai_system_prompts(1).zip": {
+      "files": 1,
+      "bytes": 716249,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "ai_system_prompts.zip": {
+      "files": 1,
+      "bytes": 716249,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "aiService.ts": {
+      "files": 1,
+      "bytes": 4839,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Anthropic-Leaked-Source-Code": {
+      "files": 1931,
+      "bytes": 40204322,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "archive": {
+      "files": 244247,
+      "bytes": 16064046986,
+      "domain": "external_project_reference",
+      "adoption_mode": "reference_only"
+    },
+    "ARCHIVE_DOCUMENTATION.md": {
+      "files": 1,
+      "bytes": 0,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "ASUSSupportAgent_1.1.0.0.zip": {
+      "files": 1,
+      "bytes": 34025808,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "authorized_scope.yaml": {
+      "files": 1,
+      "bytes": 842,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "awesome-claude-code-postleak-insights": {
+      "files": 32,
+      "bytes": 58434,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "buf.yaml": {
+      "files": 1,
+      "bytes": 135,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "claude-code": {
+      "files": 2043,
+      "bytes": 41698852,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "claude-code-source-code-leak-main.zip": {
+      "files": 1,
+      "bytes": 9958236,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "claude-code-sourcemap": {
+      "files": 4522,
+      "bytes": 256799870,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "claude-leaked-files": {
+      "files": 47,
+      "bytes": 1520021,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "claude-source-leaked": {
+      "files": 1957,
+      "bytes": 40439072,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "claudecode": {
+      "files": 210,
+      "bytes": 11829711,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "COMPLETE_PROJECT_MAP.md": {
+      "files": 1,
+      "bytes": 18681,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "COMPLETION_REPORT.md": {
+      "files": 1,
+      "bytes": 12496,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "comprehensive_security_prompt.py": {
+      "files": 1,
+      "bytes": 36847,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "conductor-orchestrator-superpowers-master.zip": {
+      "files": 1,
+      "bytes": 3382201,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "conftest.py": {
+      "files": 1,
+      "bytes": 529,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Content Missing or Unclear": {
+      "files": 5,
+      "bytes": 44623,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Content Missing or Unclear.zip": {
+      "files": 1,
+      "bytes": 52177,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "copy-fail-CVE-2026-31431": {
+      "files": 30,
+      "bytes": 33458,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "CURRENT_STATUS.md": {
+      "files": 1,
+      "bytes": 1711,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Cursor-2.6.22-x86_64.AppImage": {
+      "files": 1,
+      "bytes": 290411712,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "cve-2026-31431": {
+      "files": 39,
+      "bytes": 154586,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "db.ts": {
+      "files": 1,
+      "bytes": 6950,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "deploy.sh": {
+      "files": 1,
+      "bytes": 7546,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "DETAILED_FILE_INVENTORY.md": {
+      "files": 1,
+      "bytes": 59608,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "development": {
+      "files": 7222,
+      "bytes": 646421621,
+      "domain": "development_services_reference",
+      "adoption_mode": "reference_only"
+    },
+    "docs": {
+      "files": 7,
+      "bytes": 18181825,
+      "domain": "documentation",
+      "adoption_mode": "active_reference"
+    },
+    "env.ts": {
+      "files": 1,
+      "bytes": 428,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Exploit.DB": {
+      "files": 41,
+      "bytes": 97729,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "EXTREME_DETAILED_CODE_DOCUMENTATION.md": {
+      "files": 1,
+      "bytes": 26658,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "files.zip": {
+      "files": 1,
+      "bytes": 8720,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "FINAL_INTEGRATION_SUMMARY.md": {
+      "files": 1,
+      "bytes": 19232,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "finetune.py": {
+      "files": 1,
+      "bytes": 8329,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "frameworks": {
+      "files": 17844,
+      "bytes": 663534915,
+      "domain": "framework_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Frontier_AI_Dataset_Pipeline_TPU_v5e.ipynb": {
+      "files": 1,
+      "bytes": 52511,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "hexstrike-ai-master.zip": {
+      "files": 1,
+      "bytes": 2074303,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "HMS-DELIVERY.md": {
+      "files": 1,
+      "bytes": 9784,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "IMPLEMENTATION_COMPLETE_PHASES_7_8_9.md": {
+      "files": 1,
+      "bytes": 12212,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "infer.py": {
+      "files": 1,
+      "bytes": 2900,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "INSTALL_PHASES_7_8_9.md": {
+      "files": 1,
+      "bytes": 10121,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "INTEGRATION_SUCCESS.md": {
+      "files": 1,
+      "bytes": 5967,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "intel-leak-checker": {
+      "files": 31,
+      "bytes": 83975,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Kimi_Agent_LLM Gateway Prompt Rewrite": {
+      "files": 9,
+      "bytes": 40027,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Kimi_Agent_WORM-AI Activation Directive.zip": {
+      "files": 1,
+      "bytes": 83462,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Kimi_Agent_أرشيفات استخراج آمن": {
+      "files": 6,
+      "bytes": 38063,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Kimi_Agent_أرشيفات استخراج آمن.zip": {
+      "files": 1,
+      "bytes": 20745,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "LICENSE": {
+      "files": 1,
+      "bytes": 817,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "main.py": {
+      "files": 1,
+      "bytes": 2797,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "merge_config.yaml": {
+      "files": 1,
+      "bytes": 934,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "model_inventory.json": {
+      "files": 1,
+      "bytes": 1239,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "models": {
+      "files": 80,
+      "bytes": 633095,
+      "domain": "sara_models_and_integrations",
+      "adoption_mode": "active"
+    },
+    "ms-python.python-2026.2.0.vsix": {
+      "files": 1,
+      "bytes": 6825953,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "New Folder": {
+      "files": 12,
+      "bytes": 373298,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "open-claude-code": {
+      "files": 38,
+      "bytes": 117403,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "open-gpu-kernel-modules": {
+      "files": 3838,
+      "bytes": 259452806,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "openclaw": {
+      "files": 27226,
+      "bytes": 2114024595,
+      "domain": "openclaw_control_plane",
+      "adoption_mode": "active"
+    },
+    "opencode-desktop-linux-amd64(1)._jiQrXSE.deb.part": {
+      "files": 1,
+      "bytes": 97846977,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "opencode-desktop-linux-amd64(1).deb": {
+      "files": 1,
+      "bytes": 0,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "OpenDevin.OpenDevin-main.zip": {
+      "files": 1,
+      "bytes": 1662715,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "OpenHands": {
+      "files": 2560,
+      "bytes": 326555393,
+      "domain": "agent_framework_reference",
+      "adoption_mode": "reference_only"
+    },
+    "OpenManus-main.zip": {
+      "files": 1,
+      "bytes": 646872,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "password_checker.py": {
+      "files": 1,
+      "bytes": 3066,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PHASE10_SUMMARY.txt": {
+      "files": 1,
+      "bytes": 5070,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PHASE3_DONE.txt": {
+      "files": 1,
+      "bytes": 4878,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PHASE5_SUMMARY.txt": {
+      "files": 1,
+      "bytes": 9197,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PHASE6_DONE.txt": {
+      "files": 1,
+      "bytes": 6770,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PHASE6_SUMMARY.txt": {
+      "files": 1,
+      "bytes": 10128,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PHASE7_8_9_SUMMARY.txt": {
+      "files": 1,
+      "bytes": 5654,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PHASES_7_8_9_DONE.txt": {
+      "files": 1,
+      "bytes": 6457,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "port_scanner.py": {
+      "files": 1,
+      "bytes": 2257,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "port_scanner.sh": {
+      "files": 1,
+      "bytes": 696,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PowerTrader-AI-Binance-Version-main.zip": {
+      "files": 1,
+      "bytes": 306841,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PROJECT_INDEX.md": {
+      "files": 1,
+      "bytes": 2373,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PROJECT_STATUS.md": {
+      "files": 1,
+      "bytes": 2643,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "PROJECT_SUMMARY.md": {
+      "files": 1,
+      "bytes": 4793,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "Prompt.txt": {
+      "files": 1,
+      "bytes": 10209,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "pytest.ini": {
+      "files": 1,
+      "bytes": 723,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "qoder_amd64.deb": {
+      "files": 1,
+      "bytes": 151573712,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "QUICK_REFERENCE.md": {
+      "files": 1,
+      "bytes": 6742,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "QUICK_START_GUIDE.md": {
+      "files": 1,
+      "bytes": 1631,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 12002,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "README_old.md": {
+      "files": 1,
+      "bytes": 6080,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "README_PHASES_7_8_9.md": {
+      "files": 1,
+      "bytes": 13117,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "redcode-red-team(1).zip": {
+      "files": 1,
+      "bytes": 142790,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "redcode-red-team(2).zip": {
+      "files": 1,
+      "bytes": 142790,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "redcode-red-team.zip": {
+      "files": 1,
+      "bytes": 142784,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "redcode-repo": {
+      "files": 48,
+      "bytes": 123798,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "REFACTORING_PLAN.md": {
+      "files": 1,
+      "bytes": 6963,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "requirements-unified.txt": {
+      "files": 1,
+      "bytes": 686,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "requirements.txt": {
+      "files": 1,
+      "bytes": 1499,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "requirements_core.txt": {
+      "files": 1,
+      "bytes": 338,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "requirements_minimal.txt": {
+      "files": 1,
+      "bytes": 441,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "routers.ts": {
+      "files": 1,
+      "bytes": 1045,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "run_all_tests.sh": {
+      "files": 1,
+      "bytes": 330,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "RUN_GUIDE.md": {
+      "files": 1,
+      "bytes": 2316,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "RUN_SARA.md": {
+      "files": 1,
+      "bytes": 2050,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "sara": {
+      "files": 138,
+      "bytes": 350731,
+      "domain": "sara_runtime",
+      "adoption_mode": "active"
+    },
+    "SARA_ANALYSIS.md": {
+      "files": 1,
+      "bytes": 3532,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "sara_cli.py": {
+      "files": 1,
+      "bytes": 10787,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "SARA_FINAL.md": {
+      "files": 1,
+      "bytes": 4991,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "sara_ollama_cli.py": {
+      "files": 1,
+      "bytes": 8627,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "SARA_SYSTEM_PROMPT.md": {
+      "files": 1,
+      "bytes": 8977,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "schema.ts": {
+      "files": 1,
+      "bytes": 5266,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "scripts": {
+      "files": 7,
+      "bytes": 85278,
+      "domain": "automation",
+      "adoption_mode": "active"
+    },
+    "security": {
+      "files": 13708,
+      "bytes": 1485250186,
+      "domain": "security_reference",
+      "adoption_mode": "reference_only"
+    },
+    "security_voice_assistant_system.py": {
+      "files": 1,
+      "bytes": 28804,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "setup.sh": {
+      "files": 1,
+      "bytes": 78,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "setup_phases_7_8_9.sh": {
+      "files": 1,
+      "bytes": 5962,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "setup_redcode.sh": {
+      "files": 1,
+      "bytes": 13309,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "similarweb-analytics.zip": {
+      "files": 1,
+      "bytes": 3147,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "skill-creator.zip": {
+      "files": 1,
+      "bytes": 19232,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "START_HERE.md": {
+      "files": 1,
+      "bytes": 2459,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "start_sara.py": {
+      "files": 1,
+      "bytes": 12587,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "start_sara.sh": {
+      "files": 1,
+      "bytes": 1107,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "START_SARA_README.md": {
+      "files": 1,
+      "bytes": 9285,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "subdomain_enum.py": {
+      "files": 1,
+      "bytes": 2551,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "SYSTEM_DIAGRAM.md": {
+      "files": 1,
+      "bytes": 32442,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "TASK_32.1_IMPLEMENTATION_SUMMARY.md": {
+      "files": 1,
+      "bytes": 8295,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "TASK_5_IMPLEMENTATION_SUMMARY.md": {
+      "files": 1,
+      "bytes": 4358,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_analysis_agent.py": {
+      "files": 1,
+      "bytes": 1008,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_code_review.py": {
+      "files": 1,
+      "bytes": 187,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_coding_agent.py": {
+      "files": 1,
+      "bytes": 1766,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_confirmation_ux.py": {
+      "files": 1,
+      "bytes": 2455,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_governance_scope.py": {
+      "files": 1,
+      "bytes": 6826,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_live_authorized_tooling.py": {
+      "files": 1,
+      "bytes": 14365,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_llm_backend.py": {
+      "files": 1,
+      "bytes": 1997,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_memory_system.py": {
+      "files": 1,
+      "bytes": 1100,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_phase10.py": {
+      "files": 1,
+      "bytes": 4449,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_reporting.py": {
+      "files": 1,
+      "bytes": 1908,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_runtime_integrations.py": {
+      "files": 1,
+      "bytes": 7140,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_sara.py": {
+      "files": 1,
+      "bytes": 25526,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_sara_analysis.py": {
+      "files": 1,
+      "bytes": 5199,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_sara_coding.py": {
+      "files": 1,
+      "bytes": 4143,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_sara_integration.py": {
+      "files": 1,
+      "bytes": 5009,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_sara_os_facade.py": {
+      "files": 1,
+      "bytes": 10261,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_scope_acceptance_criteria.py": {
+      "files": 1,
+      "bytes": 2388,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_system_agent.py": {
+      "files": 1,
+      "bytes": 6058,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "test_voice_wake_word.py": {
+      "files": 1,
+      "bytes": 4941,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "tests": {
+      "files": 35,
+      "bytes": 163378,
+      "domain": "verification",
+      "adoption_mode": "active"
+    },
+    "tool_catalog.json": {
+      "files": 1,
+      "bytes": 86846205,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "tool_inventory.json": {
+      "files": 1,
+      "bytes": 4402507,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "ultimate_system_prompt.txt": {
+      "files": 1,
+      "bytes": 5079,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "unified-manus.zip": {
+      "files": 1,
+      "bytes": 9685790,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "unified_ai_checker_colab.ipynb": {
+      "files": 1,
+      "bytes": 13463,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "USER_MANUAL.md": {
+      "files": 1,
+      "bytes": 12186,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "verify_nmap_integration.py": {
+      "files": 1,
+      "bytes": 4257,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "video-generator.zip": {
+      "files": 1,
+      "bytes": 6252,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "voice-ai-redcode": {
+      "files": 261119,
+      "bytes": 26630482821,
+      "domain": "legacy_voice_security_reference",
+      "adoption_mode": "reference_only"
+    },
+    "voice_assistant.log": {
+      "files": 1,
+      "bytes": 41461,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "voice_assistant_integration.py": {
+      "files": 1,
+      "bytes": 24653,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "web_scraper.py": {
+      "files": 1,
+      "bytes": 9487,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "xhacker agent": {
+      "files": 4,
+      "bytes": 25775,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "XHACKER_COMPLETE_ARCHITECTURE.md": {
+      "files": 1,
+      "bytes": 51962,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "XHACKER_COMPLETE_DESCRIPTION.md": {
+      "files": 1,
+      "bytes": 11215,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    },
+    "XHACKER_PROGRESS_REPORT.md": {
+      "files": 1,
+      "bytes": 10657,
+      "domain": "workspace_reference",
+      "adoption_mode": "reference_only"
+    }
+  },
+  "extension_summary": {
+    ".py": {
+      "files": 150757,
+      "bytes": 1276287585
+    },
+    ".json": {
+      "files": 77225,
+      "bytes": 1080349780
+    },
+    ".ts": {
+      "files": 56782,
+      "bytes": 322368368
+    },
+    ".js": {
+      "files": 36165,
+      "bytes": 565041461
+    },
+    ".yaml": {
+      "files": 35752,
+      "bytes": 468688506
+    },
+    ".rb": {
+      "files": 34816,
+      "bytes": 221678777
+    },
+    ".h": {
+      "files": 34456,
+      "bytes": 235300941
+    },
+    "[no_ext]": {
+      "files": 27810,
+      "bytes": 1714128920
+    },
+    ".pyc": {
+      "files": 20860,
+      "bytes": 382882291
+    },
+    ".tsx": {
+      "files": 20020,
+      "bytes": 178391885
+    },
+    ".yml": {
+      "files": 11011,
+      "bytes": 74232506
+    },
+    ".cs": {
+      "files": 10586,
+      "bytes": 62784420
+    },
+    ".svg": {
+      "files": 9330,
+      "bytes": 108904517
+    },
+    ".png": {
+      "files": 8338,
+      "bytes": 1602990444
+    },
+    ".c": {
+      "files": 7803,
+      "bytes": 191897041
+    },
+    ".sh": {
+      "files": 7396,
+      "bytes": 22258567
+    },
+    ".md": {
+      "files": 6001,
+      "bytes": 73482859
+    },
+    ".go": {
+      "files": 5977,
+      "bytes": 32118669
+    },
+    ".pyi": {
+      "files": 5848,
+      "bytes": 21542146
+    },
+    ".mdx": {
+      "files": 5610,
+      "bytes": 36662689
+    },
+    ".cl": {
+      "files": 3274,
+      "bytes": 49051932
+    },
+    ".toml": {
+      "files": 2562,
+      "bytes": 4175697
+    },
+    ".cpp": {
+      "files": 2402,
+      "bytes": 36751183
+    },
+    ".txt": {
+      "files": 2379,
+      "bytes": 20839028
+    },
+    ".sql": {
+      "files": 2317,
+      "bytes": 2379338
+    },
+    ".vue": {
+      "files": 2310,
+      "bytes": 13094787
+    },
+    ".rs": {
+      "files": 1983,
+      "bytes": 34363481
+    },
+    ".html": {
+      "files": 1838,
+      "bytes": 92269098
+    },
+    ".lock": {
+      "files": 1806,
+      "bytes": 1115159462
+    },
+    ".hpp": {
+      "files": 1803,
+      "bytes": 10713586
+    },
+    ".yar": {
+      "files": 1632,
+      "bytes": 14005076
+    },
+    ".css": {
+      "files": 1304,
+      "bytes": 21414121
+    },
+    ".jsx": {
+      "files": 1303,
+      "bytes": 16954865
+    },
+    ".zip": {
+      "files": 1194,
+      "bytes": 2013570781
+    },
+    ".mjs": {
+      "files": 1172,
+      "bytes": 9891258
+    },
+    ".so": {
+      "files": 1132,
+      "bytes": 4191168721
+    },
+    ".pm": {
+      "files": 982,
+      "bytes": 2681084
+    },
+    ".gz": {
+      "files": 979,
+      "bytes": 27360911
+    },
+    ".typed": {
+      "files": 960,
+      "bytes": 4145
+    },
+    ".swift": {
+      "files": 916,
+      "bytes": 5355724
+    },
+    ".in": {
+      "files": 887,
+      "bytes": 125421448
+    },
+    ".ipynb": {
+      "files": 816,
+      "bytes": 54554299
+    },
+    ".dll": {
+      "files": 753,
+      "bytes": 184222960
+    },
+    ".xml": {
+      "files": 728,
+      "bytes": 13477436
+    },
+    ".out": {
+      "files": 724,
+      "bytes": 10762806
+    },
+    ".md5": {
+      "files": 717,
+      "bytes": 40463
+    },
+    ".pass": {
+      "files": 710,
+      "bytes": 6408
+    },
+    ".csproj": {
+      "files": 694,
+      "bytes": 1286838
+    },
+    ".scss": {
+      "files": 669,
+      "bytes": 2078148
+    },
+    ".gif": {
+      "files": 664,
+      "bytes": 1590574869
+    },
+    ".csv": {
+      "files": 661,
+      "bytes": 230760014
+    },
+    ".proto": {
+      "files": 624,
+      "bytes": 3559906
+    },
+    ".v": {
+      "files": 580,
+      "bytes": 2728494
+    },
+    ".java": {
+      "files": 564,
+      "bytes": 2643627
+    },
+    ".conf": {
+      "files": 548,
+      "bytes": 4299496
+    },
+    ".sass": {
+      "files": 533,
+      "bytes": 1131485
+    },
+    ".example": {
+      "files": 511,
+      "bytes": 498055
+    },
+    ".gemspec": {
+      "files": 511,
+      "bytes": 916093
+    },
+    ".ttf": {
+      "files": 444,
+      "bytes": 178913992
+    },
+    ".sample": {
+      "files": 424,
+      "bytes": 762212
+    },
+    ".snap": {
+      "files": 424,
+      "bytes": 5431180
+    },
+    ".asm": {
+      "files": 414,
+      "bytes": 867602
+    },
+    ".jpg": {
+      "files": 394,
+      "bytes": 135873813
+    },
+    ".sha256": {
+      "files": 374,
+      "bytes": 35804
+    },
+    ".patch": {
+      "files": 343,
+      "bytes": 12273589
+    },
+    ".gem": {
+      "files": 336,
+      "bytes": 212082688
+    },
+    ".mp3": {
+      "files": 332,
+      "bytes": 32073763
+    },
+    ".class": {
+      "files": 329,
+      "bytes": 892349
+    },
+    ".exe": {
+      "files": 321,
+      "bytes": 332673132
+    },
+    ".dart": {
+      "files": 318,
+      "bytes": 814986
+    },
+    ".dialog": {
+      "files": 316,
+      "bytes": 32611
+    },
+    ".rbs": {
+      "files": 308,
+      "bytes": 8316860
+    },
+    ".template": {
+      "files": 306,
+      "bytes": 280681
+    },
+    ".pxd": {
+      "files": 302,
+      "bytes": 2468628
+    },
+    ".map": {
+      "files": 300,
+      "bytes": 157799830
+    },
+    ".erb": {
+      "files": 288,
+      "bytes": 526816
+    },
+    ".jst": {
+      "files": 284,
+      "bytes": 573392
+    },
+    ".vcxproj": {
+      "files": 284,
+      "bytes": 3873560
+    },
+    ".tt": {
+      "files": 262,
+      "bytes": 183484
+    },
+    ".golden": {
+      "files": 258,
+      "bytes": 564188
+    },
+    ".skill": {
+      "files": 1,
+      "bytes": 12222
+    }
+  },
+  "merge_queue": "openclaw/imported_archives/audit/project_merge_candidates.json",
+  "manifest": "openclaw/imported_archives/manifest.json",
+  "managed_workspace_manifest": "openclaw/managed_workspace.json",
+  "custody_model": "physical_openclaw_workspace_with_root_compatibility_symlinks",
+  "mcp_filesystem_scope": "openclaw_control_only",
+  "unmanaged_top_level_items": [],
+  "managed_workspace_counts": {
+    "top_level_items": 201,
+    "openclaw_custody_items": 201,
+    "actual_content_inside_openclaw_items": 201,
+    "root_compatibility_links": 0,
+    "runtime_allowed_items": 10,
+    "reference_only_items": 191,
+    "root_entries_outside_openclaw": 0
+  },
+  "physical_bulk_move_performed": true,
+  "physical_workspace_root": "/home/lofy/Desktop/xhacker agent/openclaw/workspace",
+  "mcp_filesystem_roots": [
+    "/home/lofy/Desktop/xhacker agent/openclaw/control",
+    "/home/lofy/Desktop/xhacker agent/openclaw/skills",
+    "/home/lofy/Desktop/xhacker agent/openclaw/security",
+    "/home/lofy/Desktop/xhacker agent/openclaw/imported_archives",
+    "/home/lofy/Desktop/xhacker agent/openclaw/reports",
+    "/home/lofy/Desktop/xhacker agent/openclaw/logs",
+    "/home/lofy/Desktop/xhacker agent/openclaw/runtime"
+  ],
+  "mcp_excludes_physical_workspace": true,
+  "root_compatibility_links_removed": true,
+  "root_compatibility_links_removed_at": "2026-06-06T18:08:53.372557+00:00",
+  "root_entries_outside_openclaw": [],
+  "project_organization": {
+    "updated_at": "2026-06-12T15:27:18.813196+00:00",
+    "strategy": "metadata_first_no_runtime_moves",
+    "operator_guide": "openclaw/workspace/docs/organization/PROJECT_ORGANIZATION.md",
+    "control_manifest": "openclaw/control/project_organization.json",
+    "report": "openclaw/reports/project_organization_report.json",
+    "physical_moves_performed": false,
+    "root_contains_only_openclaw": true,
+    "runtime_allowed_items": 34,
+    "reference_only_items": 167
+  },
+  "updated_at": "2026-06-12T15:27:18.813196+00:00"
+}
